@@ -1,0 +1,35 @@
+ERROR - 2021-11-01 14:56:29 --> Error connecting to the database: Access denied for user '****'@'116.75.165.178' (using password: YES)
+CRITICAL - 2021-11-01 14:56:29 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'116.75.165.178' (using password: YES)
+#0 C:\xampp\htdocs\myprodxn\system\Database\BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\xampp\htdocs\myprodxn\system\Database\BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 C:\xampp\htdocs\myprodxn\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#3 C:\xampp\htdocs\myprodxn\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\ApiControllers\Auth\Login.php(32): CodeIgniter\BaseModel->first()
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Auth\Login->index()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Auth\Login))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-11-01 15:41:23 --> 22 : The requested URL returned error: 404 Not Found
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('GET', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(118): CodeIgniter\HTTP\CURLRequest->request('GET', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(51): App\Core\MyController->getData('http://localhos...', Array, 'eyJ0eXAiOiJKV1Q...')
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getSubcategory()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-11-01 16:21:19 --> 22 : The requested URL returned error: 404 Not Found
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('GET', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(118): CodeIgniter\HTTP\CURLRequest->request('GET', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(51): App\Core\MyController->getData('http://localhos...', Array, 'eyJ0eXAiOiJKV1Q...')
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getSubcategory()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

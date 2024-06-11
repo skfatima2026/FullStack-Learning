@@ -1,0 +1,204 @@
+CRITICAL - 2023-11-21 19:15:41 --> Undefined array key "id"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 56)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:15:50 --> Undefined array key "id"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 56)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:21:11 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 87)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:23:07 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 87)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:23:10 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 87)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:23:59 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 87)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:24:08 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 87)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('8')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:25:29 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 87)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(88): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('8')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:27:55 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 87)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(89): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('8')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:29:17 --> Undefined array key "title"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(100): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 100)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(89): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('8')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 19:30:05 --> Undefined array key "file_type"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(239): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 239)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(89): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('8')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 22:00:35 --> Undefined array key "id"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 56)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(89): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 22:01:05 --> Undefined array key "file_url"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselsetting.php(120): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 120)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(89): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcarouselsetting('7')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 22:02:52 --> Undefined array key "file_type"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(104): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 104)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->updatecarouselsetting('8')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-11-21 22:12:03 --> Undefined array key "file_type"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(59): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 59)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->updatedesign()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-11-21 22:18:56 --> Undefined array key "experience"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/updatecompanydetails.php(173): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 173)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/upd...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(1899): view('sitesetting/upd...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcompanydetails('1')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 22:19:28 --> Undefined array key "youtube"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/updatecompanydetails.php(257): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 257)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/upd...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(1899): view('sitesetting/upd...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcompanydetails('1')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 22:43:01 --> Undefined array key "youtube"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/updatecompanydetails.php(257): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 257)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/upd...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(1899): view('sitesetting/upd...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editcompanydetails('1')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-21 22:50:26 --> Undefined array key "id"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/updatewhychooseyoutagline.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 56)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/upd...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(677): view('sitesetting/upd...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->updatewhychooseyoutagline()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-11-21 22:58:00 --> Unknown column 'updated' in 'field list'
+ERROR - 2023-11-21 22:58:25 --> Unknown column 'updated' in 'field list'
+ERROR - 2023-11-21 23:02:24 --> Unknown column 'updated' in 'field list'

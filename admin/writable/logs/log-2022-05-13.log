@@ -1,0 +1,232 @@
+CRITICAL - 2022-05-13 17:06:50 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:06:50 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:06:50 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:06:56 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:06:56 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:06:56 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:06:59 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 400, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(400): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->required_tools_bargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:07:50 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 400, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(400): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->required_tools_bargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:08:02 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:08:02 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:08:02 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:38:58 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:38:58 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:38:58 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:39:38 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:39:38 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:39:38 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:39:44 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:39:44 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:39:44 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:41:05 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:41:05 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:41:05 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:42:03 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:42:03 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:42:03 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:55:52 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:55:52 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 244, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(244): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->specificenquirycomponentmultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-13 17:55:52 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home3/pisysqvw...', 275, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Cpc.php(275): sizeof(NULL)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}

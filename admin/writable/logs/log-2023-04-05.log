@@ -1,0 +1,63 @@
+CRITICAL - 2023-04-05 10:13:28 --> Undefined array key "tool_name"
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(189): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 189)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:13:28 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2494): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 2494)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolDetails()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:13:32 --> Undefined array key "tool_name"
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(189): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 189)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:13:32 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2494): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 2494)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolDetails()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:14:09 --> Undefined array key "tool_name"
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(189): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 189)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:14:09 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2494): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 2494)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolDetails()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:18:28 --> Undefined array key 2
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(1014): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 1014)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:18:37 --> Undefined array key 2
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(848): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 848)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-04-05 10:18:49 --> Undefined array key "actual_total_price"
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(76): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 76)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->fetchEnquirydetails()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

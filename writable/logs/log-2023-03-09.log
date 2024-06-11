@@ -1,0 +1,129 @@
+CRITICAL - 2023-03-09 01:04:16 --> syntax error, unexpected single-quoted string " Phone:", expecting ")"
+#0 /home4/daylap9a/public_html/system/Router/Router.php(160): CodeIgniter\Router\Router->autoRoute('/')
+#1 /home4/daylap9a/public_html/system/CodeIgniter.php(702): CodeIgniter\Router\Router->handle('/')
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(358): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-03-09 12:51:44 --> Too few arguments to function App\Core\MyController::sendMail(), 3 passed in /home4/daylap9a/public_html/app/Controllers/Index.php on line 78 and exactly 5 expected
+#0 /home4/daylap9a/public_html/app/Controllers/Index.php(78): App\Core\MyController->sendMail('kumarkharare@gm...', 'Contact Details', 'Email: kumarkha...')
+#1 /home4/daylap9a/public_html/app/Controllers/Index.php(24): App\Controllers\Index->contactus()
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-03-09 12:52:03 --> Object of class CodeIgniter\Email\Email could not be converted to string
+#0 /home4/daylap9a/public_html/app/Controllers/Index.php(78): App\Core\MyController->sendMail('kumarkharare@gm...', 'Contact Details', Object(CodeIgniter\Email\Email), '9420820223', 'Test Kumar')
+#1 /home4/daylap9a/public_html/app/Controllers/Index.php(24): App\Controllers\Index->contactus()
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-03-09 12:53:31 --> Object of class CodeIgniter\Email\Email could not be converted to string
+#0 /home4/daylap9a/public_html/app/Controllers/Index.php(78): App\Core\MyController->sendMail('kumarkharare@gm...', 'Contact Details', Object(CodeIgniter\Email\Email), '9420820223', 'Test Kumar')
+#1 /home4/daylap9a/public_html/app/Controllers/Index.php(24): App\Controllers\Index->contactus()
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-03-09 01:23:59 --> syntax error, unexpected single-quoted string "</td>", expecting ")"
+#0 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('/home4/daylap9a...')
+#1 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Core\\MyCont...')
+#2 /home4/daylap9a/public_html/app/Controllers/Index.php(8): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Core\\MyCont...')
+#3 /home4/daylap9a/public_html/system/Router/Router.php(491): include_once('/home4/daylap9a...')
+#4 /home4/daylap9a/public_html/system/Router/Router.php(160): CodeIgniter\Router\Router->autoRoute('/')
+#5 /home4/daylap9a/public_html/system/CodeIgniter.php(702): CodeIgniter\Router\Router->handle('/')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(358): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-09 12:55:05 --> Object of class CodeIgniter\Email\Email could not be converted to string
+#0 /home4/daylap9a/public_html/app/Controllers/Index.php(78): App\Core\MyController->sendMail('kumarkharare@gm...', 'Contact Details', Object(CodeIgniter\Email\Email), '9420820223', 'Test Kumar')
+#1 /home4/daylap9a/public_html/app/Controllers/Index.php(24): App\Controllers\Index->contactus()
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-03-09 01:26:26 --> syntax error, unexpected double-quote mark, expecting ")"
+#0 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('/home4/daylap9a...')
+#1 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Core\\MyCont...')
+#2 /home4/daylap9a/public_html/app/Controllers/Index.php(8): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Core\\MyCont...')
+#3 /home4/daylap9a/public_html/system/Router/Router.php(491): include_once('/home4/daylap9a...')
+#4 /home4/daylap9a/public_html/system/Router/Router.php(160): CodeIgniter\Router\Router->autoRoute('/')
+#5 /home4/daylap9a/public_html/system/CodeIgniter.php(702): CodeIgniter\Router\Router->handle('/')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(358): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-09 01:27:32 --> syntax error, unexpected single-quoted string "<!DOCTYPE html>", expecting ")"
+#0 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('/home4/daylap9a...')
+#1 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Core\\MyCont...')
+#2 /home4/daylap9a/public_html/app/Controllers/Index.php(8): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Core\\MyCont...')
+#3 /home4/daylap9a/public_html/system/Router/Router.php(491): include_once('/home4/daylap9a...')
+#4 /home4/daylap9a/public_html/system/Router/Router.php(160): CodeIgniter\Router\Router->autoRoute('/')
+#5 /home4/daylap9a/public_html/system/CodeIgniter.php(702): CodeIgniter\Router\Router->handle('/')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(358): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-09 12:59:50 --> Object of class CodeIgniter\Email\Email could not be converted to string
+#0 /home4/daylap9a/public_html/app/Controllers/Index.php(78): App\Core\MyController->sendMail('kumarkharare@gm...', 'Contact Details', Object(CodeIgniter\Email\Email), '9420820223', 'Test Kumar')
+#1 /home4/daylap9a/public_html/app/Controllers/Index.php(24): App\Controllers\Index->contactus()
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-03-09 13:00:22 --> Object of class CodeIgniter\Email\Email could not be converted to string
+#0 /home4/daylap9a/public_html/app/Controllers/Index.php(78): App\Core\MyController->sendMail('kumarkharare@gm...', 'Contact Details', Object(CodeIgniter\Email\Email), '9420820223', 'Test Kumar')
+#1 /home4/daylap9a/public_html/app/Controllers/Index.php(24): App\Controllers\Index->contactus()
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-03-09 13:12:55 --> Object of class CodeIgniter\Email\Email could not be converted to string
+#0 /home4/daylap9a/public_html/app/Controllers/Index.php(78): App\Core\MyController->sendMail('kumarkharare@gm...', 'Contact Details', Object(CodeIgniter\Email\Email), '9420820223', 'Test Kumar')
+#1 /home4/daylap9a/public_html/app/Controllers/Index.php(24): App\Controllers\Index->contactus()
+#2 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#3 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-03-09 02:03:38 --> syntax error, unexpected identifier "project", expecting ")"
+#0 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('/home4/daylap9a...')
+#1 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Core\\MyCont...')
+#2 /home4/daylap9a/public_html/app/Controllers/Index.php(8): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Core\\MyCont...')
+#3 /home4/daylap9a/public_html/system/Router/Router.php(491): include_once('/home4/daylap9a...')
+#4 /home4/daylap9a/public_html/system/Router/Router.php(160): CodeIgniter\Router\Router->autoRoute('/')
+#5 /home4/daylap9a/public_html/system/CodeIgniter.php(702): CodeIgniter\Router\Router->handle('/')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(358): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-09 02:03:52 --> syntax error, unexpected identifier "project", expecting ")"
+#0 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('/home4/daylap9a...')
+#1 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Core\\MyCont...')
+#2 /home4/daylap9a/public_html/app/Controllers/Index.php(8): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Core\\MyCont...')
+#3 /home4/daylap9a/public_html/system/Router/Router.php(491): include_once('/home4/daylap9a...')
+#4 /home4/daylap9a/public_html/system/Router/Router.php(160): CodeIgniter\Router\Router->autoRoute('/')
+#5 /home4/daylap9a/public_html/system/CodeIgniter.php(702): CodeIgniter\Router\Router->handle('/')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(358): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-09 02:04:09 --> syntax error, unexpected identifier "project", expecting ")"
+#0 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('/home4/daylap9a...')
+#1 /home4/daylap9a/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Core\\MyCont...')
+#2 /home4/daylap9a/public_html/app/Controllers/Index.php(8): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Core\\MyCont...')
+#3 /home4/daylap9a/public_html/system/Router/Router.php(491): include_once('/home4/daylap9a...')
+#4 /home4/daylap9a/public_html/system/Router/Router.php(160): CodeIgniter\Router\Router->autoRoute('/')
+#5 /home4/daylap9a/public_html/system/CodeIgniter.php(702): CodeIgniter\Router\Router->handle('/')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(358): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

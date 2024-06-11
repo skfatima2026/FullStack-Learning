@@ -1,0 +1,14 @@
+ERROR - 2021-12-03 12:30:48 --> Error connecting to the database: Access denied for user '****'@'116.73.92.72' (using password: YES)
+CRITICAL - 2021-12-03 12:30:48 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'116.73.92.72' (using password: YES)
+#0 C:\xampp\htdocs\myprodxn\system\Database\BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\xampp\htdocs\myprodxn\system\Database\BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `c...', Array, false)
+#2 C:\xampp\htdocs\myprodxn\system\Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 C:\xampp\htdocs\myprodxn\system\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(69): CodeIgniter\BaseModel->findAll()
+#5 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Index.php(15): App\Core\MyController->__construct()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(779): App\Controllers\WebControllers\Index->__construct()
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(390): CodeIgniter\CodeIgniter->createController()
+#8 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}

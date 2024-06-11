@@ -1,0 +1,1315 @@
+ERROR - 2023-10-01 11:32:18 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 11:32:45 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 11:50:56 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 11:53:51 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 11:53:52 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 11:54:37 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 11:54:38 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 12:10:38 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 12:10:40 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 12:21:09 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 12:21:13 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:26:53 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:27:41 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:27:42 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:33:01 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:33:02 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:35:19 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:35:20 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:36:11 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:36:12 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:37:15 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:37:52 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:37:53 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:39:43 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:39:44 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:39:54 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:40:34 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:40:37 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:56:18 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:56:42 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:56:43 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 13:56:47 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:18:01 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(41): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:30:00 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:30:00 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:30:14 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:30:14 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:30:37 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:30:37 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:31:37 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:31:37 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:31:38 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:31:38 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:31:39 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:31:39 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:33:25 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:33:25 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:34:19 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:34:19 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:34:19 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:34:19 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:34:20 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:34:20 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:34:20 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:34:20 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:34:20 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:34:20 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:34:20 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:34:20 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:35:03 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:35:03 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:35:12 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:35:12 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:35:26 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-10-01 14:35:26 --> Undefined constant "DASHBOARD_PATH"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(220): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/View/View.php(222): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Common.php(1217): CodeIgniter\View\View->render('index/index-2', Array, true)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(73): view('index/index-2', Array)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-10-01 14:36:19 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:38:07 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:38:10 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:39:34 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:39:38 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:39:47 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:39:48 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:39:50 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:40:13 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:41:55 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:42:26 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:42:27 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:42:28 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:46:08 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 14:49:18 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 15:05:47 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 15:05:51 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 15:05:55 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 15:06:09 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 16:37:27 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 16:37:31 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 18:07:10 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 18:07:55 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 18:08:23 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 18:08:32 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 18:08:39 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 18:13:25 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2023-10-01 18:17:22 --> mysqli_sql_exception: Unknown column 'status' in 'where clause' in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php:314
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/MySQLi/Connection.php(314): mysqli->query('SELECT *\nFROM `...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(713): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseConnection.php(641): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Database/BaseBuilder.php(1866): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/Model.php(213): CodeIgniter\Database\BaseBuilder->get()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/BaseModel.php(583): CodeIgniter\Model->doFindAll(0, 0)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/app/Controllers/Index.php(61): App\Core\MyModel->get_all_rows('tbl_progress_fe...', '*', Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(936): App\Controllers\Index->index()
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(432): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#10 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/CodeIgniter.php(333): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(43): CodeIgniter\CodeIgniter->run()
+#12 {main}

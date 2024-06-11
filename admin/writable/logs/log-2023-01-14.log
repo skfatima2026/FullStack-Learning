@@ -1,0 +1,56 @@
+CRITICAL - 2023-01-14 11:25:26 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-14 12:45:53 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-14 13:08:26 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-14 13:34:40 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-14 13:37:30 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-14 13:39:19 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-14 13:47:43 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-14 13:48:53 --> Undefined variable $toolname
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(922): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 922)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

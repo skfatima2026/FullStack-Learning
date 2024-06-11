@@ -1,0 +1,76 @@
+ERROR - 2021-11-03 17:29:31 --> Error connecting to the database: Access denied for user '****'@'116.74.154.28' (using password: YES)
+CRITICAL - 2021-11-03 17:29:31 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'116.74.154.28' (using password: YES)
+#0 C:\xampp\htdocs\myprodxn\system\Database\BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\xampp\htdocs\myprodxn\system\Database\BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 C:\xampp\htdocs\myprodxn\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#3 C:\xampp\htdocs\myprodxn\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\ApiControllers\Auth\Login.php(32): CodeIgniter\BaseModel->first()
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Auth\Login->index()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Auth\Login))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-11-03 17:29:31 --> 22 : The requested URL returned error: 500 Internal Server Error
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(133): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Index.php(37): App\Core\MyController->postData('http://localhos...', Array)
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Index->login()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Index))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2021-11-03 17:32:31 --> Error connecting to the database: Access denied for user '****'@'116.74.154.28' (using password: YES)
+CRITICAL - 2021-11-03 17:32:31 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'116.74.154.28' (using password: YES)
+#0 C:\xampp\htdocs\myprodxn\system\Database\BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\xampp\htdocs\myprodxn\system\Database\BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 C:\xampp\htdocs\myprodxn\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#3 C:\xampp\htdocs\myprodxn\system\BaseModel.php(622): CodeIgniter\Model->doFirst()
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\ApiControllers\Auth\Login.php(32): CodeIgniter\BaseModel->first()
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Auth\Login->index()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Auth\Login))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-11-03 17:32:31 --> 22 : The requested URL returned error: 500 Internal Server Error
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(133): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Index.php(37): App\Core\MyController->postData('http://localhos...', Array)
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Index->login()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Index))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-11-03 17:34:35 --> Cannot use object of type stdClass as array
+#0 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->publishNeed()
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2021-11-03 17:35:04 --> Cannot use object of type stdClass as array
+#0 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->publishNeed()
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2021-11-03 17:37:19 --> Undefined variable: body
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(111): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 111, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->publishNeed()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-03 18:03:23 --> Invalid file: home/index.php
+#0 C:\xampp\htdocs\myprodxn\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('home/index.php')
+#1 C:\xampp\htdocs\myprodxn\system\Common.php(1092): CodeIgniter\View\View->render('home/index', Array, true)
+#2 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Homepage.php(43): view('home/index', Array)
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Homepage->index()
+#4 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Homepage))
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}

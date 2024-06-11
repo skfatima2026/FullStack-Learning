@@ -1,0 +1,56 @@
+CRITICAL - 2023-10-03 09:22:17 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/testimonialindex.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/tes...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(1554): view('sitesetting/tes...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->testimonials()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-03 11:02:44 --> Undefined array key "title"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/user.php(86): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 86)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/use...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(2136): view('sitesetting/use...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->user()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-03 11:02:45 --> Undefined array key "title"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/user.php(86): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 86)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/use...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(2136): view('sitesetting/use...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->user()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-03 11:47:59 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselindex.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(25): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->index()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-03 11:48:22 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get_post()
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->change_visibility_carousel()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-10-03 11:48:23 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get_post()
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->change_visibility_carousel()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}

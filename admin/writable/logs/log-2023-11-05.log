@@ -1,0 +1,33 @@
+CRITICAL - 2023-11-05 13:42:33 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 C:\xampp\htdocs\siddhatva\admin\app\Views\sitesetting\viewaboutus.php(2): include()
+#1 C:\xampp\htdocs\siddhatva\admin\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\siddhatva\admin\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\siddhatva\admin\system\Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 C:\xampp\htdocs\siddhatva\admin\app\Controllers\Commondesign.php(790): view('sitesetting/vie...', Array)
+#5 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#6 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\siddhatva\admin\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-05 15:47:48 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 C:\xampp\htdocs\siddhatva\admin\app\Views\admins\index.php(2): include()
+#1 C:\xampp\htdocs\siddhatva\admin\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\siddhatva\admin\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\siddhatva\admin\system\Common.php(1094): CodeIgniter\View\View->render('admins/index', Array, true)
+#4 C:\xampp\htdocs\siddhatva\admin\app\Controllers\admins.php(24): view('admins/index', Array)
+#5 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(802): App\Controllers\Admins->index()
+#6 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admins))
+#7 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\siddhatva\admin\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-11-05 21:42:08 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 C:\xampp\htdocs\siddhatva\admin\app\Views\sitesetting\viewachievement.php(2): include()
+#1 C:\xampp\htdocs\siddhatva\admin\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\siddhatva\admin\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\siddhatva\admin\system\Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 C:\xampp\htdocs\siddhatva\admin\app\Controllers\Commondesign.php(525): view('sitesetting/vie...', Array)
+#5 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(802): App\Controllers\Commondesign->achievement()
+#6 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 C:\xampp\htdocs\siddhatva\admin\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\siddhatva\admin\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

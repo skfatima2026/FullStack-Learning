@@ -1,0 +1,52 @@
+ERROR - 2022-05-05 12:46:58 --> Unknown column 'e.tool_id' in 'on clause'
+CRITICAL - 2022-05-05 12:46:58 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Enquiry.php(30): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'e.*,t.tool_name...', Array, Array)
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->index()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-05-05 12:47:08 --> Unknown column 'e.tool_id' in 'on clause'
+CRITICAL - 2022-05-05 12:47:08 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Enquiry.php(30): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'e.*,t.tool_name...', Array, Array)
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->index()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-05-05 12:49:26 --> Unknown column 'e.tool_id' in 'on clause'
+CRITICAL - 2022-05-05 12:49:26 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Enquiry.php(30): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'e.*,t.tool_name...', Array, Array)
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->index()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-05 12:57:34 --> Invalid argument supplied for foreach()
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Views/enquiry/add.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argumen...', '/home3/pisysqvw...', 30, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/View/View.php(214): include('/home3/pisysqvw...')
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/add', Array, true)
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Enquiry.php(53): view('enquiry/add', Array)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->add()
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-05-05 12:58:11 --> Invalid argument supplied for foreach()
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Views/enquiry/add.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argumen...', '/home3/pisysqvw...', 30, Array)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/View/View.php(214): include('/home3/pisysqvw...')
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/add', Array, true)
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Enquiry.php(53): view('enquiry/add', Array)
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->add()
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

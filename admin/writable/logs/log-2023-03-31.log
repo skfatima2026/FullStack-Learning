@@ -1,0 +1,22 @@
+CRITICAL - 2023-03-31 12:35:34 --> Undefined array key "gstnumber"
+#0 /home4/daylap9a/public_html/admin/app/Views/master/edit.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 81)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('master/edit', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Master.php(34): view('master/edit', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Master->edit('1')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Master))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-31 19:06:21 --> Undefined array key "gstnumber"
+#0 /home4/daylap9a/public_html/admin/app/Views/master/edit.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 81)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('master/edit', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Master.php(34): view('master/edit', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Master->edit('1')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Master))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

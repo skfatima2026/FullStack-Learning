@@ -1,0 +1,60 @@
+CRITICAL - 2022-09-13 10:20:50 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 884)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-09-13 10:22:00 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(747): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 747)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-09-13 10:40:07 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 160)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1330): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-09-13 10:40:13 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 160)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1330): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+ERROR - 2022-09-13 10:43:47 --> Unknown column 'sd.tool_changed_resaon' in 'field list'
+CRITICAL - 2022-09-13 10:43:47 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Actualtools.php(45): App\Core\MyModel->get_all_rows('tbl_shift_detai...', 'sd.*,SUM(sd.too...', Array, Array)
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Actualtools->index()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Actualtools))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-09-13 10:45:08 --> Unknown column 'sd.tool_changed_resaon' in 'field list'
+CRITICAL - 2022-09-13 10:45:08 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Actualtools.php(45): App\Core\MyModel->get_all_rows('tbl_shift_detai...', 'sd.*,SUM(sd.too...', Array, Array)
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Actualtools->index()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Actualtools))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-09-13 10:46:36 --> Unknown column 'sd.tool_changed_resaon' in 'field list'
+CRITICAL - 2022-09-13 10:46:36 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Actualtools.php(45): App\Core\MyModel->get_all_rows('tbl_shift_detai...', 'sd.*,SUM(sd.too...', Array, Array)
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Actualtools->index()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Actualtools))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}

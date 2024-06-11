@@ -1,0 +1,4 @@
+CRITICAL - 2023-09-22 13:49:06 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/system/bootstrap.php(148): CodeIgniter\CodeIgniter->initialize()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/index.php(34): require('/Applications/X...')
+#2 {main}

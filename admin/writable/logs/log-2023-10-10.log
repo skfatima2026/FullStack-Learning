@@ -1,0 +1,142 @@
+CRITICAL - 2023-10-10 09:47:27 --> Undefined variable $model
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Dashboard.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/Applications/X...', 19)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Dashboard->index()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-10-10 13:09:01 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/user.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/use...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(2136): view('sitesetting/use...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->user()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-10-10 13:40:32 --> Error connecting to the database: Unknown database 'pisysqvw_Siddhatva'
+CRITICAL - 2023-10-10 13:40:32 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'pisysqvw_Siddhatva'
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(695): App\Core\MyModel->get_all_rows('tbl_about_us', '*')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-10 15:44:42 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/user.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/use...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(2136): view('sitesetting/use...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->user()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 15:44:45 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/aboutus.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/abo...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(696): view('sitesetting/abo...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 15:44:46 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/aboutus.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/abo...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(696): view('sitesetting/abo...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 15:44:46 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/aboutus.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/abo...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(696): view('sitesetting/abo...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 15:44:47 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/aboutus.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/abo...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(696): view('sitesetting/abo...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 15:44:47 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/aboutus.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/abo...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(696): view('sitesetting/abo...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 15:44:47 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/companydetails.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/com...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(1598): view('sitesetting/com...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->companydetails()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 15:44:47 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/carouselindex.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/car...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Dashboard.php(22): view('sitesetting/car...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Dashboard->index()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 16:46:52 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/featuredservices.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/fea...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(689): view('sitesetting/fea...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editfeaturedservices('33')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-10 16:46:55 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/featuredservicesindex.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1092): CodeIgniter\View\View->render('sitesetting/fea...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(678): view('sitesetting/fea...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->featuressetting()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

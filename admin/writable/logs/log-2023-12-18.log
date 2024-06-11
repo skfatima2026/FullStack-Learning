@@ -1,0 +1,39 @@
+CRITICAL - 2023-12-18 09:54:06 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/viewaboutus.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(949): view('sitesetting/vie...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->aboutus()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-12-18 09:59:46 --> Too few arguments to function App\Controllers\Commondesign::updatehistory(), 0 passed in /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php on line 802 and exactly 1 expected
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->updatehistory()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-12-18 11:54:48 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/faqindex.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/faq...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(1830): view('sitesetting/faq...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->frequentlyaskedquestion()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-12-18 12:00:17 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Views/sitesetting/editblog.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/edi...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/app/Controllers/Commondesign.php(3251): view('sitesetting/edi...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editblog('1')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatva/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

@@ -1,0 +1,1516 @@
+<?php
+
+namespace App\Controllers;
+
+use App\Core\MyController;
+use App\Models\Sitefunction;
+
+class Commondesign extends MyController
+{
+    public function __construct()
+    {
+
+        parent::__construct();
+        date_default_timezone_set('Asia/Kolkata');
+        $this->utc_time = date('Y-m-d H:i');
+        $this->utc_date = date('Y-m-d');
+        $this->dataModule = array();
+        $this->dataModule['controller'] = $this;
+    }
+    public function index()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['carousel'] = $model->get_all_rows(TBL_CAROUSEL_DESIGN, "*");
+        echo view('sitesetting/carouselindex', $this->dataModule);
+    }
+
+
+    public function addcarousel()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        echo view('sitesetting/addcarousel', $this->dataModule);
+    }
+    public function updatedesign()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+
+            'title' =>  $postData['title'],
+            'sub_title' => $postData['sub_title'],
+            'status' => 1,
+            'created' => $this->utc_time,
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'carousel/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+        // return json_encode($data);
+        $result = $model->insert_data(TBL_CAROUSEL_DESIGN, $data);
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH);
+    }
+    public function editcarouselsetting($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['carousel'] =  $model->get_all_rows(TBL_CAROUSEL_DESIGN, "*", array('id' => $id));
+        echo view('sitesetting/carouselsetting', $this->dataModule);
+    }
+
+    public function updatecarouselsetting($id)
+    {
+        // return json_encode();
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        // return json_encode($postData);
+        $data = array(
+            'title' =>  $postData['title'],
+            'sub_title' => $postData['sub_title'],
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'carousel/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+        // return json_encode($data);
+        $result = $model->update_data(TBL_CAROUSEL_DESIGN, $data, array('id' => $id));
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH);
+    }
+    public function addservice()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        echo view('sitesetting/addservices', $this->dataModule);
+    }
+    public function addfeatureview()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        echo view('sitesetting/addfeature', $this->dataModule);
+    }
+    public function editfeatureview($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['feature'] =  $model->get_all_rows(TBL_FEATURES, "*", array('id' => $id));
+        echo view('sitesetting/features', $this->dataModule);
+    }
+    public function featureadd()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'title' =>  $postData['title'],
+            'sub_title' => $postData['sub_title'],
+            'description' => $postData['description'],
+            'icon' => $postData['icon'],
+            'iconcolor' => $postData['iconcolor'],
+            'status' => 1,
+            'created' => $this->utc_time,
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->insert_data(TBL_FEATURES, $data);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/features');
+    }
+
+    public function featureupdate($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'title' =>  $postData['title'],
+            'sub_title' => $postData['sub_title'],
+            'description' => $postData['description'],
+            'icon' => $postData['icon'],
+            'iconcolor' => $postData['iconcolor'],
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->update_data(TBL_FEATURES, $data, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/features');
+    }
+    public function addfeatures()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'title' => $postData['title'],
+            'image' => $postData['iconValue'],
+            'description' => $postData['description'],
+            'status' => 1,
+            'created' => $this->utc_time,
+            'updated' => $this->utc_time
+        );
+
+        $result = $model->insert_data(TBL_FEATURED_SERVICES, $data);
+
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/featuressetting');
+    }
+    public function featuressetting()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['features'] = $model->get_all_rows(TBL_FEATURED_SERVICES, "*");
+        echo view('sitesetting/featuredservicesindex', $this->dataModule);
+    }
+    public function editfeaturedservices($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['features'] =  $model->get_all_rows(TBL_FEATURED_SERVICES, "*", array('id' => $id));
+        echo view('sitesetting/featuredservices', $this->dataModule);
+    }
+    public function aboutus()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['aboutus'] = $model->get_all_rows(TBL_ABOUT_US, "*");
+        echo view('sitesetting/aboutus', $this->dataModule);
+    }
+    public function topservices()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['topservices'] = $model->get_all_rows(TBL_TOP_SERVICES, "*");
+        echo view('sitesetting/topservice', $this->dataModule);
+    }
+
+    public function calltoaction()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['calltoaction'] = $model->get_all_rows(TBL_CALL_TO_ACTION, "*");
+        echo view('sitesetting/calltoaction', $this->dataModule);
+    }
+
+    public function faq()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['question'] = $model->get_all_rows(TBL_FREQUENTLY_ASKED_QUESTION, "*");
+        echo view('sitesetting/askedquestionindex', $this->dataModule);
+    }
+
+    public function updatequestiontitleimage($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'title' =>  $postData['title'],
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'askedquestion/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->update_data(TBL_FREQUENTLY_ASKED_QUESTION_TITLE, $data, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/faq');
+    }
+    public function updatequestionimage()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['title'] = $model->get_all_rows(TBL_FREQUENTLY_ASKED_QUESTION_TITLE, "*");
+        echo view('sitesetting/askedquestionupdate', $this->dataModule);
+    }
+    public function editquestionanswer($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['faq'] = $model->get_all_rows(TBL_FREQUENTLY_ASKED_QUESTION, "*", array('id' => $id));
+        echo view('sitesetting/askedquestion', $this->dataModule);
+    }
+    public function addquestion()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        echo view('sitesetting/addtechnicalquestion', $this->dataModule);
+    }
+    public function addtechnicalquestion()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'question' =>  $postData['question'],
+            'answer' => $postData['answer'],
+            'status' => 1,
+            'created' => $this->utc_time,
+            'updated' => $this->utc_time
+        );
+        $result = $model->insert_data(TBL_FREQUENTLY_ASKED_QUESTION, $data);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/faq');
+    }
+
+    public function portfolio()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['portfolio'] = $model->get_all_rows(TBL_PORTFOLIO, "*");
+        $this->dataModule['portfolio_images'] = $model->get_all_rows(TBL_PORTFOLIO_IMAGES, "*");
+        //  return json_encode($this->dataModule['portfolio']);
+        echo view('sitesetting/portfolio_index', $this->dataModule);
+    }
+
+    public function addportfolioimage()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+
+        echo view('sitesetting/portfolio', $this->dataModule);
+    }
+
+    public function updateimages($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'image_type' => $postData['image_type'],
+            'image_title' => $postData['title'],
+            'image_description' => $postData['description'],
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'portfolio/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->update_data(TBL_PORTFOLIO_IMAGES, $data, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'Portfolio Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/portfolio');
+    }
+    public function portfoliodescription()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['portfolio'] = $model->get_all_rows(TBL_PORTFOLIO, "*");
+        echo view('sitesetting/portfolio_description', $this->dataModule);
+    }
+
+    public function teamtitle()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['teamtitle'] = $model->get_all_rows(TBL_TEAM_TITLE, "*");
+        echo view('sitesetting/teamtitle', $this->dataModule);
+    }
+
+    public function updateteamtitle($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'title' => $postData['title'],
+
+            'updated' => $this->utc_time
+        );
+        $result = $model->update_data(TBL_TEAM_TITLE, $data, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'Team Title Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/team');
+    }
+    public function updateportfoliodescription()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'description' => $postData['description'],
+            'updated' => $this->utc_time
+        );
+        $result = $model->update_data(TBL_PORTFOLIO, $data, array('id' => 1));
+        $this->session->setFlashdata('success_message', 'Portfolio Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/portfoliodescription');
+    }
+    public function change_visibility_faq()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_FAQ, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+    }
+    public function change_visibility_carousel()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_CAROUSEL_DESIGN, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+    }
+    public function change_visibility_images()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_PORTFOLIO_IMAGES, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+        // $action = "Admin " . $name["admin_name"] . " Status Change to " . $stat;
+        //  $this->addMemberlog($action);
+    }
+
+    public function change_visibility_insta()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('instagram_status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_TEAM, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+        // $action = "Admin " . $name["admin_name"] . " Status Change to " . $stat;
+        //  $this->addMemberlog($action);
+    }
+    public function change_visibility_facebook()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('facebook_status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_TEAM, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+        // $action = "Admin " . $name["admin_name"] . " Status Change to " . $stat;
+        //  $this->addMemberlog($action);
+    }
+    public function change_visibility_twitter()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('twitter_status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_TEAM, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+        // $action = "Admin " . $name["admin_name"] . " Status Change to " . $stat;
+        //  $this->addMemberlog($action);
+    }
+
+    public function change_visibility_linkedin()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('linkedin_status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_TEAM, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+        // $action = "Admin " . $name["admin_name"] . " Status Change to " . $stat;
+        //  $this->addMemberlog($action);
+    }
+    public function change_visibility_testimonial()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_TESTIMONIALS, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+        // $action = "Admin " . $name["admin_name"] . " Status Change to " . $stat;
+        //  $this->addMemberlog($action);
+    }
+    public function change_visibility_client()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_CLIENT_REVIEWS, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+    }
+    public function change_visibility_team()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_TEAM, $data_array,  array('id' => $this->request->getPost('id')));
+        //$name = $this->Sitefunction->get_single_row(TBL_ADMIN, 'admin_name', array('id' => $this->request->getPost('id')));
+        $stat = "";
+        if (trim($this->request->get_post('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+    }
+    public function editportfolioimages($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        //  $id = $this->request->getGet('id');
+        //  $this->dataModule['portfolio'] = $model->get_all_rows(TBL_PORTFOLIO, "*", array('id' => $id));
+        $this->dataModule['portfolio_images'] = $model->get_single_row(TBL_PORTFOLIO_IMAGES, "*", array('id' => $id));
+        //return json_encode($this->dataModule['portfolio_images']);
+        echo view('sitesetting/updateportfolioimage', $this->dataModule);
+    }
+    public function updateportfolioimages()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        // return json_encode($postData);
+        $data = array(
+            'image_title' => $postData['title'],
+            'image_description' => $postData['description'],
+            'image_type' => $postData['image_type'],
+            'status' => 1,
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'portfolio/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+        $result = $model->insert_data(TBL_PORTFOLIO_IMAGES, $data);
+        $this->session->setFlashdata('success_message', 'Portfolio Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/portfolio');
+    }
+    public function updateportfolio()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        // return json_encode($_FILES['images']);
+        //  $id = $data['id'];$_POST
+        // $data['title'] = $postData['title'];
+        // $data['sub_title'] = $postData['sub_title'];
+        // $data['updated'] = $this->utc_time;
+        $data = array(
+            'description' => $postData['description'],
+            'status' => 1,
+            'updated' => $this->utc_time
+        );
+        for ($i = 0; $i < count($_FILES['images']["name"]); $i++) {
+            // $data['images'] = $_FILES['images']["name"][$i];
+
+
+            if (isset($_FILES['images']["name"][$i]) && !empty($_FILES['images']["name"][$i])) {
+                $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+                $file_extension = pathinfo($_FILES['images']["name"][$i], PATHINFO_EXTENSION);
+                $file_name1 = $randdom . '.' . $file_extension;
+                if ($_FILES['images']["error"][$i] <= 0) {
+                    move_uploaded_file($_FILES['images']['tmp_name'][$i], IMAGE_UPLOAD_PATH  . 'portfolio/apptab/' . $file_name1);
+                    $data['images'] = $file_name1;
+                } else {
+                    $this->session->setFlashdata('error', 'Error! Try again!!!');
+                }
+            }
+        }
+        // return json_encode($data);
+        $result = $model->update_data(TBL_PORTFOLIO, $data, array('id' => 1));
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/portfolio');
+    }
+    public function updatequestion($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        //  $id = $data['id'];$_POST
+        // $data['title'] = $postData['title'];
+        // $data['sub_title'] = $postData['sub_title'];
+        // $data['updated'] = $this->utc_time;
+        $data = array(
+
+            'question' =>  $postData['question'],
+            'answer' => $postData['answer'],
+
+            'updated' => $this->utc_time
+
+        );
+
+
+        // return json_encode($data);
+        $result = $model->update_data(TBL_FREQUENTLY_ASKED_QUESTION, $data, array('id' => $id));
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/faq');
+    }
+    public function updatecalltoaction()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        // return json_encode($postData);
+        $data = array(
+            'title' => $postData['title'],
+            'description' =>  $postData['description'],
+            'url' => $postData['url'],
+            'updated' => $this->utc_time,
+        );
+        //    return json_encode($_FILES['image']);
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'calltoaction/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        // return json_encode($data);
+        $result = $model->update_data(TBL_CALL_TO_ACTION, $data, array('id' => 1));
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/calltoaction');
+    }
+    public function updatetopservices()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        if (array_key_exists('first_tab_status', $postData)) {
+            $first_tab_status = 1;
+        } else {
+            $first_tab_status = 0;
+        }
+
+        if (array_key_exists('second_tab_status', $postData)) {
+            $second_tab_status = 1;
+        } else {
+            $second_tab_status = 0;
+        }
+
+        if (array_key_exists('third_tab', $postData)) {
+            $third_tab = 1;
+        } else {
+            $third_tab = 0;
+        }
+
+        // return json_encode($postData);
+        $data = array(
+            'service1_name' =>  $postData['service1_name'],
+            'service2_name' => $postData['service2_name'],
+            'service3_name' =>  $postData['service3_name'],
+            'service1_status' => $first_tab_status,
+            'service2_status' => $second_tab_status,
+            'service3_status' => $third_tab,
+            'service1_subtitle' =>  $postData['service1_sub_title'],
+            'service2_subtitle' => $postData['service2_sub_title'],
+            'service3_subtitle' =>  $postData['service3_sub_title'],
+            'service1_description' => $postData['service1_description'],
+            'service2_description' => $postData['service2_description'],
+            'service3_description' => $postData['service3_description'],
+            //   'service_img' =>  $postData['service1_name'],
+
+            'updated' => $this->utc_time
+        );
+
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'topservices/' . $file_name1);
+                $data['service_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->update_data(TBL_TOP_SERVICES, $data, array('id' => 1));
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/topservices');
+    }
+
+
+    public function contactus()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['contact'] = $model->get_all_rows(TBL_CONTACT_US, "*");
+        echo view('sitesetting/contactus', $this->dataModule);
+    }
+
+    public function editfeaturesservices($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+
+            'description' => $postData['description'],
+            'title' => $postData['title'],
+            'image' => $postData['iconValue'],
+
+            'updated' => $this->utc_time,
+        );
+        $result = $model->update_data(TBL_FEATURED_SERVICES, $data, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'Featured Services Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/featuressetting');
+    }
+
+    public function change_visibility()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        //  return json_encode("hello");
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+
+        $model->update_data(TBL_CONTACT_US, $data_array,  array('id' => $this->request->getPost('id')));
+
+        if (trim($this->request->getPost('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+    }
+    public function change_visibility_featuredservices()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        //  return json_encode("hello");
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+
+        $model->update_data(TBL_FEATURED_SERVICES, $data_array,  array('id' => $this->request->getPost('id')));
+        if (trim($this->request->getPost('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+    }
+
+    public function change_visibility_asked_question()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        //  return json_encode("hello");
+        $data_array = array('status' => trim($this->request->getPost('visibility')), 'updated' => $this->utc_time);
+        $model->update_data(TBL_FREQUENTLY_ASKED_QUESTION, $data_array,  array('id' => $this->request->getPost('id')));
+        if (trim($this->request->getPost('visibility')) == 1) {
+            $stat = "Available";
+        } else {
+            $stat = "Unavailable";
+        }
+    }
+
+    public function features()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['features'] = $model->get_all_rows(TBL_FEATURES, "*");
+        echo view('sitesetting/featuresindex', $this->dataModule);
+    }
+
+    public function editfeatures()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        // return json_encode($postData);
+        $data = array(
+            'tab1_description' =>  $postData['tab1_description'],
+            'tab4_description' => $postData['tab4_description'],
+            'tab1_title' =>  $postData['tab1_title'],
+            'tab1_subtitle' => $postData['tab1_subtitle'],
+            'tab3_subtitle' =>  $postData['tab3_subtitle'],
+            'tab4_subtitle' => $postData['tab4_subtitle'],
+            'tab2_description' => $postData['tab2_description'],
+            'tab2_title' => $postData['tab2_title'],
+            'tab2_subtitle' => $postData['tab2_subtitle'],
+            'tab4_title' => $postData['tab4_title'],
+            'tab3_title' => $postData['tab3_title'],
+            'tab5_description' => $postData['tab5_description'],
+            'tab3_description' => $postData['tab3_description'],
+            'tab5_title' => $postData['tab5_title'],
+            'tab6_description' => $postData['tab6_description'],
+            'tab6_title' => $postData['tab6_title'],
+            'tab6_subtitle' => $postData['tab6_subtitle'],
+            'tab5_subtitle' => $postData['tab5_subtitle'],
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['tab1_image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['tab2_image']) && !empty($_FILES['tab2_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['tab2_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['tab2_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['tab2_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['tab2_image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['tab3_image']) && !empty($_FILES['tab3_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['tab3_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['tab3_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['tab3_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['tab3_image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+        if (isset($_FILES['tab4_image']) && !empty($_FILES['tab4_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['tab4_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['tab4_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['tab4_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['tab4_image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+        if (isset($_FILES['tab5_image']) && !empty($_FILES['tab5_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['tab5_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['tab5_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['tab5_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['tab5_image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['tab6_image']) && !empty($_FILES['tab6_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['tab6_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['tab6_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['tab6_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'features/' . $file_name1);
+                $data['tab6_image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        //return json_encode($data);
+        $result = $model->update_data(TBL_FEATURES, $data, array('id' => 1));
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/features');
+    }
+    public function addfaqquestion()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+
+        echo view('sitesetting/addfaq', $this->dataModule);
+    }
+    public function addfaq()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'question' => $postData['question'],
+            'answer' => $postData['answer'],
+            'icon' => $postData['iconValue'],
+            'status' => 1,
+            'created' => $this->utc_time,
+            'updated' => $this->utc_time,
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->insert_data(TBL_FAQ, $data);
+        $this->session->setFlashdata('success_message', 'FAQ Added Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/frequentlyaskedquestion');
+    }
+    public function editfaq($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['faq'] = $model->get_all_rows(TBL_FAQ, '*', array('id' => $id));
+        //return json_encode($this->dataModule['faq']);
+        echo view('sitesetting/faq', $this->dataModule);
+    }
+    public function updatefaqquestion($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'question' => $postData['question'],
+            'answer' => $postData['answer'],
+            'icon' => $postData['iconValue'],
+
+            'updated' => $this->utc_time,
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->update_data(TBL_FAQ, $data, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'FAQ Added Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/frequentlyaskedquestion');
+    }
+    public function deletefaq($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $result = $model->delete_data(TBL_FAQ, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'FAQ Deleted Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/faq');
+    }
+
+    public function frequentlyaskedquestion()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['faq'] = $model->get_all_rows(TBL_FAQ, "*");
+        echo view('sitesetting/faqindex', $this->dataModule);
+    }
+
+    public function updatetestimonials($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'name' =>  $postData['name'],
+            'position' => $postData['position'],
+            'description' =>  $postData['description'],
+            'updated' => $this->utc_time
+        );
+
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'testimonials/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+
+        //   return json_encode($data);
+        $result = $model->update_data(TBL_TESTIMONIALS, $data, array('id' => $id));
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/testimonials');
+    }
+
+    public function testimonials()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['testimonials'] = $model->get_all_rows(TBL_TESTIMONIALS, "*");
+        echo view('sitesetting/testimonialindex', $this->dataModule);
+    }
+
+    public function edittestimonials($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['testimonials'] = $model->get_all_rows(TBL_TESTIMONIALS, "*", array('id' => $id));
+        echo view('sitesetting/testimonials', $this->dataModule);
+    }
+    public function addtestimonials()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'name' => $postData['name'],
+            'position' => $postData['position'],
+            'description' => $postData['description'],
+            'status' => 1,
+            'created' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'testimonials/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->insert_data(TBL_TESTIMONIALS, $data);
+        $this->session->setFlashdata('success_message', 'Testimonial Added Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/testimonials');
+    }
+    public function updatefaq()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+
+        $data = array(
+            'first_question' => $postData['question1'],
+            'first_question_answer' => $postData['first_question_answer'],
+            'second_question' => $postData['question2'],
+            'second_question_answer' => $postData['second_question_answer'],
+            'third_question' => $postData['question3'],
+            'third_question_answer' => $postData['third_question_answer'],
+            'fourth_question' => $postData['question4'],
+            'fourth_question_answer' => $postData['fourth_question_answer'],
+            'fifth_question' => $postData['question5'],
+            'fifth_question_answer' => $postData['fifth_question_answer'],
+            'sixth_question' => $postData['question6'],
+            'sixth_question_answer' => $postData['sixth_question_answer'],
+            'seventh_question' => $postData['question7'],
+            'seventh_question_answer' => $postData['seventh_question_answer'],
+            'eighth_question' => $postData['question8'],
+            'eighth_question_answer' => $postData['eighth_question_answer'],
+            'nineth_question' => $postData['question9'],
+            'nineth_question_answer' => $postData['nineth_question_answer'],
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['first_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['second_image']) && !empty($_FILES['second_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['second_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['second_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['second_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['second_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['third_image']) && !empty($_FILES['third_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['third_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['third_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['third_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['third_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['fourth_image']) && !empty($_FILES['fourth_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['fourth_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['fourth_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['fourth_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['fourth_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['fifth_image']) && !empty($_FILES['fifth_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['fifth_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['fifth_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['fifth_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['fifth_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        //   return json_encode($_FILES['sixth_image']);
+        if (isset($_FILES['sixth_image']) && !empty($_FILES['sixth_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['sixth_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['sixth_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['sixth_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['sixth_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['seventh_image']) && !empty($_FILES['seventh_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['seventh_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['seventh_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['seventh_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['seventh_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['eighth_image']) && !empty($_FILES['eighth_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['eighth_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['eighth_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['eighth_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['eighth_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['nineth_image']) && !empty($_FILES['nineth_image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['nineth_image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['nineth_image']["error"] <= 0) {
+                move_uploaded_file($_FILES['nineth_image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'frequentlyaskedquestion/' . $file_name1);
+                $data['nineth_question_img'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+        $result = $model->update_data(TBL_FAQ, $data, array('id' => 1));
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/frequentlyaskedquestion');
+    }
+    public function clientreviews()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['client'] = $model->get_all_rows(TBL_CLIENT_REVIEWS, "*");
+        echo view('sitesetting/clientreviewsindex', $this->dataModule);
+    }
+    public function editclientreviews($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['clientreviews'] = $model->get_all_rows(TBL_CLIENT_REVIEWS, "*");
+        echo view('sitesetting/clientreviews', $this->dataModule);
+    }
+    public function addclient()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        echo view('sitesetting/addclient', $this->dataModule);
+    }
+    public function addclientreviews()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $data = array();
+        $data['name'] = $this->request->getPost('name');
+        $data['title'] = $this->request->getPost('title');
+        $data['description'] = $this->request->getPost('description');
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'clientreviews/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $data['status'] = 1;
+        $data['created'] = date('Y-m-d H:i:s');
+        $data['updated'] = date('Y-m-d H:i:s');
+        $result = $model->insert_data(TBL_CLIENT_REVIEWS, $data);
+        $this->session->setFlashdata('success_message', 'Client Review Added Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/clientreviews');
+    }
+    public function updateclientreviews($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'name' => $postData['name'],
+            'title' => $postData['title'],
+            'description' => $postData['description'],
+
+            'updated' => $this->utc_time
+
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'clientreviews/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+
+        //   return json_encode($data);
+        $result = $model->update_data(TBL_CLIENT_REVIEWS, $data, array('id' => $id));
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/clientreviews');
+    }
+
+    public function addtestmonial()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        echo view('sitesetting/addtestmonial', $this->dataModule);
+    }
+    public function updateaboutus()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'about_us_description' =>  $postData['aboutus'],
+            'updated' => $this->utc_time
+        );
+        $result = $model->update_data(TBL_ABOUT_US, $data, array('id' => 1));
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/aboutus');
+    }
+
+    public function addteammember()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        if (array_key_exists('twitter_status', $postData)) {
+            $twitter_status = 1;
+        } else {
+            $twitter_status = 0;
+        }
+
+        if (array_key_exists('facebook_status', $postData)) {
+            $facebook_status = 1;
+        } else {
+            $facebook_status = 0;
+        }
+
+        if (array_key_exists('instagram_status', $postData)) {
+            $instagram_status = 1;
+        } else {
+            $instagram_status = 0;
+        }
+
+        if (array_key_exists('linkedin_status', $postData)) {
+            $linkedin_status = 1;
+        } else {
+            $linkedin_status = 0;
+        }
+        $data = array(
+            'name' => $postData['name'],
+            'position' => $postData['position'],
+            'twitter_link' => $postData['twitter_link'],
+            'facebook_link' => $postData['facebook_link'],
+            'linkedin_link' => $postData['linkedin_link'],
+            'instagram_link' => $postData['instagram_link'],
+            'twitter_status' => $twitter_status,
+            'facebook_status' => $facebook_status,
+            'linkedin_status' => $linkedin_status,
+            'instagram_status' => $instagram_status,
+            'status' => 1,
+            'created' => date('Y-m-d H:i:s'),
+            'updated' => date('Y-m-d H:i:s')
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'team/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->insert_data(TBL_TEAM, $data);
+        $this->session->setFlashdata('success_message', 'Team Member Added Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/team');
+    }
+
+    public function editteam($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['team'] = $model->get_all_rows(TBL_TEAM, '*', array('id' => $id));
+        echo view('sitesetting/team', $this->dataModule);
+    }
+    public function addteam()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        echo view('sitesetting/addteam', $this->dataModule);
+    }
+    public function team()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['team'] = $model->get_all_rows(TBL_TEAM, "*");
+        echo view('sitesetting/teamindex', $this->dataModule);
+    }
+
+    public function updateteam($id)
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        if (array_key_exists('twitter_status', $postData)) {
+            $twitter_status = 1;
+        } else {
+            $twitter_status = 0;
+        }
+
+        if (array_key_exists('facebook_status', $postData)) {
+            $facebook_status = 1;
+        } else {
+            $facebook_status = 0;
+        }
+
+        if (array_key_exists('instagram_status', $postData)) {
+            $instagram_status = 1;
+        } else {
+            $instagram_status = 0;
+        }
+
+        if (array_key_exists('linkedin_status', $postData)) {
+            $linkedin_status = 1;
+        } else {
+            $linkedin_status = 0;
+        }
+        $data = array(
+            'name' => $postData['name'],
+            'position' => $postData['position'],
+            'twitter_link' => $postData['twitter_link'],
+            'facebook_link' => $postData['facebook_link'],
+            'linkedin_link' => $postData['linkedin_link'],
+            'instagram_link' => $postData['instagram_link'],
+            'twitter_status' => $twitter_status,
+            'facebook_status' => $facebook_status,
+            'linkedin_status' => $linkedin_status,
+            'instagram_status' => $instagram_status,
+
+            'updated' => date('Y-m-d H:i:s')
+        );
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'team/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->update_data(TBL_TEAM, $data, array('id' => $id));
+        $this->session->setFlashdata('success_message', 'Team Member Added Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/team');
+    }
+
+    public function video_content()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $this->dataModule['onfocus'] = $model->get_all_rows(TBL_VIDEO_CONTENT, "*");
+        echo view('sitesetting/videocontent', $this->dataModule);
+    }
+    public function updatevideocontent()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'title' => $postData['title'],
+            'sub_title' => $postData['sub_title'],
+            'sub_point' => $postData['subpoint'],
+            'url' => $postData['url'],
+            'updated' => $this->utc_time
+        );
+        if (isset($_FILES['video']) && !empty($_FILES['video'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['video']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['video']["error"] <= 0) {
+                move_uploaded_file($_FILES['video']['tmp_name'], IMAGE_UPLOAD_PATH  . 'videocontent/' . $file_name1);
+                $data['video'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        if (isset($_FILES['image']) && !empty($_FILES['image'])) {
+            $randdom = round(microtime(time() * 1000)) . rand(000, 999);
+            $file_extension = pathinfo($_FILES['image']["name"], PATHINFO_EXTENSION);
+            $file_name1 = $randdom . '.' . $file_extension;
+            if ($_FILES['image']["error"] <= 0) {
+                move_uploaded_file($_FILES['image']['tmp_name'], IMAGE_UPLOAD_PATH  . 'videocontent/' . $file_name1);
+                $data['image'] = $file_name1;
+            } else {
+                $this->session->setFlashdata('error', 'Error! Try again!!!');
+            }
+        }
+        $result = $model->update_data(TBL_VIDEO_CONTENT, $data, array('id' => 1));
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/video_content');
+    }
+    public function updatefeatures()
+    {
+        $model = new Sitefunction();
+        $model->protect(false);
+        $postData = $this->request->getPost();
+        $data = array(
+            'first_feature_title' =>  $postData['feature1_title'],
+            'second_feature_title' => $postData['feature2_title'],
+            'third_feature_title' =>  $postData['feature3_title'],
+            'fourth_feature_title' => $postData['feature4_title'],
+            'fifth_feature_title' =>  $postData['feature5_title'],
+            'sixth_feature_title' => $postData['feature6_title'],
+            'first_feature_description' => $postData['feature1_description'],
+            'second_feature_description' => $postData['feature2_description'],
+            'third_feature_description' => $postData['feature3_description'],
+            'fourth_feature_description' => $postData['feature4_description'],
+            'fifth_feature_description' => $postData['feature5_description'],
+            'sixth_feature_description' => $postData['feature6_description'],
+            'updated' => $this->utc_time
+        );
+        //   return json_encode($data);
+        $result = $model->update_data(TBL_FEATURED_SERVICES, $data, array('id' => 1));
+        //return json_encode($result);
+        $this->session->setFlashdata('success_message', 'Site Setting Updated Successfully');
+        return redirect()->to(COMMON_DESIGN_PATH . '/featuressetting');
+    }
+}

@@ -1,0 +1,220 @@
+ERROR - 2024-02-12 11:14:12 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:14:12 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:14:40 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:14:40 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:14:45 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:14:45 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:16:00 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:16:00 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:16:27 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:16:27 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:16:28 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:16:28 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:16:36 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:16:36 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:17:11 --> Table 'pisysqvw_pisyst.tbl_brand_association' doesn't exist
+CRITICAL - 2024-02-12 11:17:11 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_assoc...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:17:12 --> Table 'pisysqvw_pisyst.tbl_brand_association' doesn't exist
+CRITICAL - 2024-02-12 11:17:12 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_assoc...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:17:17 --> Table 'pisysqvw_pisyst.tbl_brand_association' doesn't exist
+CRITICAL - 2024-02-12 11:17:17 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_assoc...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:18:44 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:18:44 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-02-12 11:18:58 --> Table 'pisysqvw_pisyst.tbl_brand_' doesn't exist
+CRITICAL - 2024-02-12 11:18:58 --> Call to a member function getResult() on bool
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(440): App\Core\MyModel->get_all_rows('tbl_brand_ asso...', '*')
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-02-12 11:20:01 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/viewbrand.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(433): view('sitesetting/vie...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrand()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-12 11:20:25 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/viewbrand.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(433): view('sitesetting/vie...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrand()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-12 11:21:37 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/viewbrandassociation.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(441): view('sitesetting/vie...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-12 11:21:57 --> Undefined array key "status"
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/viewbrandassociation.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 91)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(441): view('sitesetting/vie...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-12 11:22:24 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get_post()
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->change_visibility_brand()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-02-12 11:23:51 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get_post()
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->change_visibility_brand_association()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-02-12 11:27:59 --> Undefined variable $category
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/addassociation.php(96): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/Applications/X...', 96)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/add...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(51): view('sitesetting/add...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->addassociation()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-12 11:41:42 --> Undefined variable $clients
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/editassociation.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/Applications/X...', 56)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/edi...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(483): view('sitesetting/edi...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editassociation('1')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-12 11:48:26 --> Undefined variable $association
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/updatebrand.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/Applications/X...', 64)
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/upd...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(492): view('sitesetting/upd...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->editbrand('5')
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-12 15:27:29 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/viewbrandassociation.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/vie...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(450): view('sitesetting/vie...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->viewbrandassociation()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

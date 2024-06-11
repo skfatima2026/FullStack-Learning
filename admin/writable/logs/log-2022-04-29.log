@@ -1,0 +1,35 @@
+CRITICAL - 2022-04-29 16:38:21 --> Invalid file: Units/index.php
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Units/index.php')
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/Common.php(1092): CodeIgniter\View\View->render('Units/index', Array, true)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Units.php(30): view('Units/index', Array)
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Units->index()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Units))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-04-29 16:38:30 --> Invalid file: Units/index.php
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Units/index.php')
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/Common.php(1092): CodeIgniter\View\View->render('Units/index', Array, true)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Units.php(30): view('Units/index', Array)
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Units->index()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Units))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-04-29 16:38:43 --> Invalid file: Units/index.php
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Units/index.php')
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/Common.php(1092): CodeIgniter\View\View->render('Units/index', Array, true)
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Units.php(30): view('Units/index', Array)
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Units->index()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Units))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-04-29 17:29:19 --> Unknown column 'member_attachment' in 'field list'
+ERROR - 2022-04-29 17:29:29 --> Unknown column 'member_attachment' in 'field list'
+ERROR - 2022-04-29 17:30:05 --> Unknown column 'member_attachment' in 'field list'
+ERROR - 2022-04-29 17:31:58 --> Unknown column 'member_attachment' in 'field list'
+ERROR - 2022-04-29 17:32:28 --> Unknown column 'member_attachment' in 'field list'
+ERROR - 2022-04-29 18:10:09 --> Unknown column 'member_attachment' in 'field list'
+ERROR - 2022-04-29 18:14:49 --> Unknown column 'member_attachment' in 'field list'
+ERROR - 2022-04-29 18:19:08 --> Unknown column 'member_attachment' in 'field list'

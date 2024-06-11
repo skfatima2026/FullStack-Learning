@@ -1,0 +1,42 @@
+ERROR - 2022-11-28 10:15:36 --> Error connecting to the database: Access denied for user '****'@'localhost' (using password: YES)
+CRITICAL - 2022-11-28 10:15:36 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+#0 /home4/daylap9a/public_html/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT `id`\nFRO...', Array, false)
+#2 /home4/daylap9a/public_html/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/app/Controllers/Index.php(23): App\Core\MyModel->get_all_rows('tbl_clientcompa...', 'id')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#8 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2022-11-28 10:25:46 --> Error connecting to the database: Access denied for user '****'@'localhost' to database 'daylap9a_tms'
+CRITICAL - 2022-11-28 10:25:46 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' to database 'daylap9a_tms'
+#0 /home4/daylap9a/public_html/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT `id`\nFRO...', Array, false)
+#2 /home4/daylap9a/public_html/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/app/Controllers/Index.php(23): App\Core\MyModel->get_all_rows('tbl_clientcompa...', 'id')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#8 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2022-11-28 10:26:47 --> Error connecting to the database: Access denied for user '****'@'localhost' to database 'daylap9a_tms'
+CRITICAL - 2022-11-28 10:26:47 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' to database 'daylap9a_tms'
+#0 /home4/daylap9a/public_html/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT `id`\nFRO...', Array, false)
+#2 /home4/daylap9a/public_html/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/app/Controllers/Index.php(23): App\Core\MyModel->get_all_rows('tbl_clientcompa...', 'id')
+#6 /home4/daylap9a/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#7 /home4/daylap9a/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#8 /home4/daylap9a/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}

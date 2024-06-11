@@ -1,0 +1,84 @@
+CRITICAL - 2022-06-01 09:59:06 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 979, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(979): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-06-01 10:05:53 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 979, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(979): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-06-01 10:06:25 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 979, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(979): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-06-01 10:06:39 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 979, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(979): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-06-01 10:10:13 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 979, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(979): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-06-01 11:34:01 --> A non-numeric value encountered
+#0 /home1/accurvq6/public_html/admin/app/Views/enquiry/calculatedetails.php(166): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric v...', '/home1/accurvq6...', 166, Array)
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/calcula...', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(329): view('enquiry/calcula...', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->calculatedetails('1')
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-06-01 11:34:08 --> A non-numeric value encountered
+#0 /home1/accurvq6/public_html/admin/app/Views/enquiry/calculatedetails.php(166): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric v...', '/home1/accurvq6...', 166, Array)
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/calcula...', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(329): view('enquiry/calcula...', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->calculatedetails('1')
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-06-01 11:34:35 --> A non-numeric value encountered
+#0 /home1/accurvq6/public_html/admin/app/Views/enquiry/calculatedetails.php(166): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric v...', '/home1/accurvq6...', 166, Array)
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/calcula...', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(329): view('enquiry/calcula...', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->calculatedetails('1')
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-06-01 11:39:55 --> A non-numeric value encountered
+#0 /home1/accurvq6/public_html/admin/app/Views/enquiry/calculatedetails.php(167): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric v...', '/home1/accurvq6...', 167, Array)
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/calcula...', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(329): view('enquiry/calcula...', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->calculatedetails('1')
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

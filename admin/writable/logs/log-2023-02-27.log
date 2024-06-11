@@ -1,0 +1,44 @@
+CRITICAL - 2023-02-27 15:53:17 --> Undefined array key "tool_life"
+#0 /home4/daylap9a/public_html/admin/app/Views/tools/edit.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 67)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('tools/edit', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Tools.php(155): view('tools/edit', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Tools->editview('5')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tools))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-27 15:55:04 --> Undefined array key "tool_life"
+#0 /home4/daylap9a/public_html/admin/app/Views/tools/edit.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 67)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('tools/edit', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Tools.php(155): view('tools/edit', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Tools->editview('2')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tools))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-27 17:34:55 --> Undefined array key "cpc_percent"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/add.php(1644): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 1644)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/add', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(100): view('enquiry/add', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->add()
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-27 17:45:22 --> Undefined array key "cpc_percent"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/add.php(1644): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 1644)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/add', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(100): view('enquiry/add', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->add()
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

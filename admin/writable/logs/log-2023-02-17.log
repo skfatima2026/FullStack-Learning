@@ -1,0 +1,91 @@
+CRITICAL - 2023-02-17 13:22:08 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 13:22:24 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(747): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 747)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 13:23:35 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 13:23:35 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 13:23:38 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(747): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 747)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:31:45 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:31:45 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:31:47 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(747): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 747)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:33:00 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:33:00 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:33:02 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(747): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 747)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:53:37 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-02-17 14:53:40 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(747): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 747)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

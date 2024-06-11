@@ -1,0 +1,37 @@
+CRITICAL - 2023-04-01 11:27:04 --> Undefined constant "App\Controllers\SUB_ADMIN"
+#0 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Subadmin->addSubadmin()
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Subadmin))
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-04-01 11:27:23 --> Undefined constant "App\Controllers\SUB_ADMIN"
+#0 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Subadmin->addSubadmin()
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Subadmin))
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-04-01 11:28:36 --> Undefined constant "App\Controllers\SUB_ADMIN"
+#0 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Subadmin->addSubadmin()
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Subadmin))
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-04-01 11:29:46 --> Undefined constant "App\Controllers\SUB_ADMIN"
+#0 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Subadmin->addSubadmin()
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Subadmin))
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-04-01 11:30:11 --> Undefined constant "App\Controllers\SUB_ADMIN"
+#0 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Subadmin->addSubadmin()
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Subadmin))
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-04-01 12:47:11 --> Undefined array key "tool_name"
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(189): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 189)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

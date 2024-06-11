@@ -1,0 +1,244 @@
+ERROR - 2022-08-23 10:27:42 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:27:42 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', 'INNER', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-08-23 10:45:28 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:45:28 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', 'INNER', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-08-23 10:45:40 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:45:40 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', 'INNER', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-08-23 10:45:47 --> Undefined constant "App\Controllers\TBL_LOTWISE_INVENTORY"
+#0 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->orderPlacedetails()
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+ERROR - 2022-08-23 10:51:19 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:51:19 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', 'INNER', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-08-23 10:51:34 --> Undefined array key 8
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(563): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 563)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-23 10:51:37 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2022-08-23 10:54:42 --> Unknown column 'templevel' in 'field list'
+ERROR - 2022-08-23 10:54:46 --> Unknown column 'templevel' in 'field list'
+ERROR - 2022-08-23 10:54:53 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:54:53 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', 'INNER', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-08-23 10:54:57 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:54:57 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', 'INNER', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-08-23 10:57:44 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:57:44 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', '', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-08-23 10:57:49 --> Unknown column 'lt.templevel' in 'field list'
+CRITICAL - 2022-08-23 10:57:49 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(187): App\Core\MyModel->get_all_rows('tbl_enquiry as ...', 'ttc.id as alloc...', Array, Array, Array, '', '', Array, 'lt.id')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-08-23 10:59:49 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 10:59:50 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 11:01:40 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 11:01:41 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 11:01:41 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 11:01:42 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 11:01:42 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 11:01:43 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 11:01:48 --> Unsupported operand types: string - string
+#0 /home1/accurvq6/public_html/admin/system/View/View.php(214): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/Enqui...', Array, true)
+#3 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(196): view('inventory/Enqui...', Array)
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-08-23 16:12:53 --> Undefined property: stdClass::$select_tool_type
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(441): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', '/home1/accurvq6...', 441)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->editenquiry()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-23 21:41:52 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(267): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 267)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->placeOrder()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-23 21:51:44 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(267): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 267)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->placeOrder()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-23 22:01:28 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-08-23 22:11:47 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-08-23 22:20:47 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Inventory.php(267): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 267)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->placeOrder()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-23 22:43:19 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}

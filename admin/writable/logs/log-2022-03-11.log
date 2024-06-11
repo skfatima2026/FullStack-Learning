@@ -1,0 +1,160 @@
+CRITICAL - 2022-03-11 14:45:51 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('politician.user...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(24): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:03:56 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(24): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:06:16 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(24): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:16:53 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism=SCRAM-SHA-256'. 'SCRAM-SHA-256' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:19:18 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism=SCRAM-SHA-256'. 'SCRAM-SHA-256' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:19:29 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism=None'. 'None' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:19:38 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism=NONE'. 'NONE' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:19:47 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism=""'. '""' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:19:53 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism='. '' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:19:59 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin'. Default authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:20:08 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/'. Default authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:20:09 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/'. Default authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:23:14 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism=SCRAM-SHA-256'. 'SCRAM-SHA-256' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 18:31:47 --> No suitable servers found (`serverSelectionTryOnce` set): [connection refused calling hello on 'localhost:27017']
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\functions.php(487): MongoDB\Driver\Manager->selectServer(Object(MongoDB\Driver\ReadPreference))
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(654): MongoDB\select_server(Object(MongoDB\Driver\Manager), Array)
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(24): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 07:36:43 --> file_get_contents(C:\xampp\htdocs\politician\writable\debugbar/debugbar_1646907843.json): failed to open stream: No such file or directory
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_get_conten...', 'C:\\xampp\\htdocs...', 80, Array)
+#1 C:\xampp\htdocs\politician\system\Debug\Toolbar\Collectors\History.php(80): file_get_contents('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\politician\system\Debug\Toolbar.php(399): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles(1647005801, 20)
+#3 C:\xampp\htdocs\politician\system\Debug\Toolbar.php(375): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#4 C:\xampp\htdocs\politician\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#5 C:\xampp\htdocs\politician\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(299): CodeIgniter\Events\Events::trigger('pre_system')
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-11 07:38:16 --> unlink(C:\xampp\htdocs\politician\writable\debugbar/debugbar_1646907902.json): No such file or directory
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp...', 'C:\\xampp\\htdocs...', 74, Array)
+#1 C:\xampp\htdocs\politician\system\Debug\Toolbar\Collectors\History.php(74): unlink('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\politician\system\Debug\Toolbar.php(399): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles(1647005894, 20)
+#3 C:\xampp\htdocs\politician\system\Debug\Toolbar.php(375): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#4 C:\xampp\htdocs\politician\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#5 C:\xampp\htdocs\politician\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(299): CodeIgniter\Events\Events::trigger('pre_system')
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}

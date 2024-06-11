@@ -1,0 +1,68 @@
+CRITICAL - 2021-10-25 13:17:55 --> Class 'Firebase\JWT\JWT' not found
+#0 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Auth\Login->index()
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Auth\Login))
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2021-10-25 13:17:55 --> 22 : The requested URL returned error: 500 Internal Server Error
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(133): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Index.php(37): App\Core\MyController->postData('http://localhos...', Array)
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Index->login()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Index))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-10-25 13:21:03 --> Class 'Firebase\JWT\JWT' not found
+#0 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Auth\Login->index()
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Auth\Login))
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2021-10-25 13:21:03 --> 22 : The requested URL returned error: 500 Internal Server Error
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(133): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Index.php(37): App\Core\MyController->postData('http://localhos...', Array)
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Index->login()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Index))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-10-25 13:22:14 --> Class 'Firebase\JWT\JWT' not found
+#0 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Auth\Login->index()
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Auth\Login))
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2021-10-25 13:22:14 --> 22 : The requested URL returned error: 500 Internal Server Error
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(133): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Index.php(37): App\Core\MyController->postData('http://localhos...', Array)
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Index->login()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Index))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-10-25 13:24:01 --> Class 'Firebase\JWT\JWT' not found
+#0 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Auth\Login->index()
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Auth\Login))
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2021-10-25 13:24:01 --> 22 : The requested URL returned error: 500 Internal Server Error
+#0 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(621): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested U...')
+#1 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(319): CodeIgniter\HTTP\CURLRequest->sendRequest(Array)
+#2 C:\xampp\htdocs\myprodxn\system\HTTP\CURLRequest.php(115): CodeIgniter\HTTP\CURLRequest->send('POST', 'http://localhos...')
+#3 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(133): CodeIgniter\HTTP\CURLRequest->request('POST', 'http://localhos...', Array)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Index.php(37): App\Core\MyController->postData('http://localhos...', Array)
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Index->login()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Index))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

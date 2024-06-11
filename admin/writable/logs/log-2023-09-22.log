@@ -1,0 +1,13 @@
+CRITICAL - 2023-09-22 13:23:00 --> Undefined array key "role_id"
+#0 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/app/Core/MyController.php(565): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/Applications/X...', 565)
+#1 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/public/includes/sidebar.php(24): App\Core\MyController->getRoleAdmin()
+#2 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/app/Views/dashboard/index.php(2): include('/Applications/X...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/system/View/View.php(214): include('/Applications/X...')
+#4 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#5 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/system/Common.php(1092): CodeIgniter\View\View->render('dashboard/index...', Array, true)
+#6 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/app/Controllers/Dashboard.php(44): view('dashboard/index...', Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/system/CodeIgniter.php(802): App\Controllers\Dashboard->index()
+#8 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#9 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#11 {main}

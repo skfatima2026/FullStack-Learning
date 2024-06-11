@@ -1,0 +1,114 @@
+[23-Apr-2022 12:01:06 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.0". You are running 7.3.33. in /home3/pisysqvw/tms.Siddhatvaindia.com/admin/vendor/composer/platform_check.php on line 24
+[25-Aug-2022 23:28:10 America/Chicago] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home1/accurvq6/public_html/admin/app/Controllers/Siteengineer.php on line 3
+[25-Aug-2022 23:28:15 America/Chicago] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home1/accurvq6/public_html/admin/app/Controllers/Siteengineer.php on line 3
+[25-Aug-2022 23:31:05 America/Chicago] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home1/accurvq6/public_html/admin/app/Controllers/Siteengineer.php on line 3
+[12-Jan-2023 01:28:20 America/Chicago] PHP Fatal error:  Uncaught ErrorException: Undefined variable $viewFile in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 235)
+#1 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): include()
+#2 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+
+Next ValueError: Path cannot be empty in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#1 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#2 {main}
+  thrown in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php on line 235
+[12-Jan-2023 01:28:29 America/Chicago] PHP Fatal error:  Uncaught ErrorException: Undefined variable $viewFile in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 235)
+#1 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): include()
+#2 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+
+Next ValueError: Path cannot be empty in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#1 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#2 {main}
+  thrown in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php on line 235
+[01-Mar-2023 07:32:13 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:32:13 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:32:13 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:54:00 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:54:00 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:54:00 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:55:47 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:55:47 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:55:47 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:55:59 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:55:59 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:55:59 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:56:09 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:56:09 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:56:09 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:56:14 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:56:14 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:56:14 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:56:33 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:56:33 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:56:33 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:58:23 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:58:23 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:58:23 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:58:37 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:58:37 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:58:37 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 07:59:02 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:59:02 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 07:59:02 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:00:50 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:00:50 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:00:50 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:00:55 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:00:55 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:00:55 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:01:52 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:01:52 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:01:52 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:01:59 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:01:59 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:01:59 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:02:28 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:02:28 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:02:28 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:02:30 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:02:30 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:02:30 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:03:14 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:03:14 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:03:14 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:03:39 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:03:39 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:03:39 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:05:24 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:05:24 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:05:24 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:06:06 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:06:06 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:06:06 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:06:08 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:06:08 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:06:08 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:06:56 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:06:56 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:06:56 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:08:09 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:08:09 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:08:09 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:09:51 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:09:51 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:09:51 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:09:58 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:09:58 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:09:58 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:41:11 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:41:11 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:41:11 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[01-Mar-2023 08:42:36 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:42:36 UTC] PHP Warning:  Unknown: Failed to open stream: Permission denied in Unknown on line 0
+[01-Mar-2023 08:42:36 UTC] PHP Fatal error:  Failed opening required '/home4/daylap9a/public_html/admin/index.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in Unknown on line 0
+[15-Mar-2023 10:56:10 Asia/Kolkata] PHP Fatal error:  Allowed memory size of 536870912 bytes exhausted (tried to allocate 8192 bytes) in /home4/daylap9a/public_html/admin/system/Database/MySQLi/Result.php on line 132

@@ -1,0 +1,50 @@
+ERROR - 2022-05-09 19:11:34 --> Unknown column 'ed.required_quantity' in 'field list'
+CRITICAL - 2022-05-09 19:11:34 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Inventory.php(166): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', 't.id as tool_id...', Array, Array, Array, '', '', Array, 'ed.tool_id')
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-05-09 19:11:37 --> Unknown column 'ed.required_quantity' in 'field list'
+CRITICAL - 2022-05-09 19:11:37 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Inventory.php(166): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', 't.id as tool_id...', Array, Array, Array, '', '', Array, 'ed.tool_id')
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-05-09 19:15:02 --> Unknown column 'ed.required_quantity' in 'field list'
+CRITICAL - 2022-05-09 19:15:02 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Inventory.php(166): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', 't.id as tool_id...', Array, Array, Array, '', '', Array, 'ed.tool_id')
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-05-09 19:15:05 --> Unknown column 'ed.required_quantity' in 'field list'
+CRITICAL - 2022-05-09 19:15:05 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Inventory.php(166): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', 't.id as tool_id...', Array, Array, Array, '', '', Array, 'ed.tool_id')
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-05-09 19:17:44 --> Unknown column 'ed.required_quantity' in 'field list'
+CRITICAL - 2022-05-09 19:17:44 --> Call to a member function getResult() on bool
+#0 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/app/Controllers/Inventory.php(166): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', 't.id as tool_id...', Array, Array, Array, '', '', Array, 'ed.tool_id')
+#3 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->fetchEnquiryinventory()
+#4 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home3/pisysqvw/tms.Siddhatvaindia.com/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}

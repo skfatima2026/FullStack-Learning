@@ -1,0 +1,11 @@
+CRITICAL - 2023-10-07 16:10:34 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 C:\xampp\htdocs\siddhatva_old\admin\app\Views\dashboard\index.php(2): include()
+#1 C:\xampp\htdocs\siddhatva_old\admin\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\siddhatva_old\admin\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\siddhatva_old\admin\system\Common.php(1092): CodeIgniter\View\View->render('dashboard/index...', Array, true)
+#4 C:\xampp\htdocs\siddhatva_old\admin\app\Controllers\Dashboard.php(20): view('dashboard/index...', Array)
+#5 C:\xampp\htdocs\siddhatva_old\admin\system\CodeIgniter.php(802): App\Controllers\Dashboard->index()
+#6 C:\xampp\htdocs\siddhatva_old\admin\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 C:\xampp\htdocs\siddhatva_old\admin\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\siddhatva_old\admin\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

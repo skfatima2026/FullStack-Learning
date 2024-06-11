@@ -1,0 +1,141 @@
+CRITICAL - 2023-01-31 09:42:33 --> Undefined array key "p_o_no"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/purchaseorderedit.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 52)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/purchas...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2051): view('enquiry/purchas...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseorderupdate('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 09:42:50 --> Undefined array key "p_o_no"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/purchaseorderedit.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 52)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/purchas...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2051): view('enquiry/purchas...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseorderupdate('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 09:43:01 --> Undefined array key "p_o_no"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/purchaseorderedit.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 52)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/purchas...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2051): view('enquiry/purchas...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseorderupdate('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 12:04:29 --> Undefined array key "p_o_no"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/purchaseorderedit.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 52)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/purchas...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2051): view('enquiry/purchas...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseorderupdate('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 12:04:32 --> Undefined variable $po
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/invoicefinal.php(184): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 184)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2034): view('enquiry/invoice...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseOrder('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 12:06:05 --> Undefined array key "p_o_no"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/purchaseorderedit.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 52)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/purchas...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2051): view('enquiry/purchas...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseorderupdate('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 12:06:08 --> Undefined variable $po
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/invoicefinal.php(184): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 184)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2034): view('enquiry/invoice...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseOrder('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 12:10:11 --> Undefined variable $po
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/invoicefinal.php(184): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 184)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2034): view('enquiry/invoice...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseOrder('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 12:11:30 --> Undefined array key "p_o_no"
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/purchaseorderedit.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 52)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/purchas...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2051): view('enquiry/purchas...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->purchaseorderupdate('19')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-01-31 14:46:56 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-31 14:46:56 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-31 14:47:02 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-31 14:47:02 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-31 15:10:23 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-31 15:10:25 --> Undefined array key 1
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

@@ -1,0 +1,12 @@
+CRITICAL - 2022-04-20 10:52:20 --> Use of undefined constant PINCODE_PATH - assumed 'PINCODE_PATH' (this will throw an Error in a future version of PHP)
+#0 C:\xampp\htdocs\politician\admin\public\includes\sidebar.php(40): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefine...', 'C:\\xampp\\htdocs...', 40, Array)
+#1 C:\xampp\htdocs\politician\admin\app\Views\dashboard\index.php(2): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\politician\admin\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\politician\admin\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\politician\admin\system\Common.php(1092): CodeIgniter\View\View->render('dashboard/index...', Array, true)
+#5 C:\xampp\htdocs\politician\admin\app\Controllers\Dashboard.php(105): view('dashboard/index...', Array)
+#6 C:\xampp\htdocs\politician\admin\system\CodeIgniter.php(802): App\Controllers\Dashboard->index()
+#7 C:\xampp\htdocs\politician\admin\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 C:\xampp\htdocs\politician\admin\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\politician\admin\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}

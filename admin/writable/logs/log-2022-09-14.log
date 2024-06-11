@@ -1,0 +1,6 @@
+CRITICAL - 2022-09-14 10:23:54 --> Unsupported operand types: string / float
+#0 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->saveMonthlyDetails()
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}

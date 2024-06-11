@@ -1,0 +1,54 @@
+CRITICAL - 2022-09-01 16:00:41 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 160)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1323): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-09-01 16:01:11 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 160)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1323): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-09-01 16:01:22 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 160)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1323): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-09-01 16:01:37 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 160)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1323): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-09-01 16:21:50 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 160)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1323): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-09-01 20:26:53 --> Undefined array key "company_name"
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Siteengineer.php(281): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 281)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Siteengineer->change_company_visibility()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Siteengineer))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-09-01 20:26:54 --> Undefined array key "company_name"
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Siteengineer.php(281): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 281)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Siteengineer->change_company_visibility()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Siteengineer))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

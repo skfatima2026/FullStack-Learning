@@ -1,0 +1,415 @@
+ERROR - 2022-08-24 01:38:55 --> Column 'lead_time' cannot be null
+ERROR - 2022-08-24 01:39:05 --> Column 'lead_time' cannot be null
+ERROR - 2022-08-24 01:39:05 --> Column 'lead_time' cannot be null
+ERROR - 2022-08-24 01:40:24 --> Column 'lead_time' cannot be null
+CRITICAL - 2022-08-24 02:08:16 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-08-24 02:08:24 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-08-24 02:09:19 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-08-24 02:15:36 --> Undefined array key 3
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 02:15:36 --> Undefined array key 8
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(563): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 563)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 02:16:03 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 09:55:09 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-08-24 09:55:19 --> Undefined array key 321
+#0 /home1/accurvq6/public_html/admin/app/Core/MyController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 170)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1332): App\Core\MyController->failure(321)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->placeOrder()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-08-24 10:25:59 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(563): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 563)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 10:25:59 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 10:26:52 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(563): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 563)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 10:26:52 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 10:30:19 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 10:58:58 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(563): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 563)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 10:58:58 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 10:59:05 --> Undefined array key 0
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:08:04 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:08:27 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:09:05 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:09:17 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:09:23 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:09:30 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:12:22 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:12:32 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:12:34 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:14:26 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:14:28 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:16:17 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:17:14 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:17:16 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(777): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 777)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:17:27 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:17:43 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:19:47 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(947): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 947)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:28:48 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(902): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 902)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:33:53 --> array_search(): Argument #2 ($haystack) must be of type array, string given
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(905): array_search('9', '0')
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:34:07 --> array_search(): Argument #2 ($haystack) must be of type array, string given
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(905): array_search('9', '0')
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:34:16 --> array_search(): Argument #2 ($haystack) must be of type array, string given
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(905): array_search('9', '0')
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:37:04 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(902): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 902)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:37:20 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(902): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 902)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:37:48 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(902): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 902)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:40:44 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(906): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 906)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:42:29 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:42:31 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:43:19 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:43:21 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:43:58 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:43:59 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:44:20 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:45:41 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:46:27 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:48:37 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:48:49 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:49:55 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:50:04 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 11:58:33 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 12:02:34 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 12:14:22 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(903): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 903)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-08-24 12:14:29 --> Undefined array key 1
+#0 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(765): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home1/accurvq6...', 765)
+#1 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisemultibargraph()
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

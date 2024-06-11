@@ -1,0 +1,191 @@
+CRITICAL - 2021-11-08 10:12:28 --> Trying to get property 'page' of non-object
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\ApiControllers\Dashboard.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to get p...', 'C:\\xampp\\htdocs...', 26, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Dashboard->fetchIndustry()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Dashboard))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 10:20:18 --> Trying to get property 'page' of non-object
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\ApiControllers\Dashboard.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to get p...', 'C:\\xampp\\htdocs...', 26, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Dashboard->fetchIndustry()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Dashboard))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 10:20:31 --> Trying to get property 'page' of non-object
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\ApiControllers\Dashboard.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to get p...', 'C:\\xampp\\htdocs...', 26, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\ApiControllers\Dashboard->fetchIndustry()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiControllers\Dashboard))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 12:41:15 --> Undefined index: needd_image
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(318): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 318, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getIndustrydata()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 12:44:13 --> Undefined index: needd_image
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(318): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 318, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getIndustrydata()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 12:46:24 --> Undefined index: need_likes
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(326): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 326, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getIndustrydata()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 13:12:25 --> Undefined variable: category
+#0 C:\xampp\htdocs\myprodxn\app\Views\profile\edit.php(86): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 86, Array)
+#1 C:\xampp\htdocs\myprodxn\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\myprodxn\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\myprodxn\system\Common.php(1092): CodeIgniter\View\View->render('profile/edit', Array, true)
+#4 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(31): view('profile/edit', Array)
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->index()
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2021-11-08 13:56:52 --> Undefined index: message
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(144): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 144, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->updateProfileAndBanner()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 13:57:11 --> Undefined index: message
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(144): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 144, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->updateProfileAndBanner()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 13:57:37 --> Undefined index: message
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(144): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 144, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->updateProfileAndBanner()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 13:58:27 --> Array to string conversion
+#0 C:\xampp\htdocs\myprodxn\public\includes\footer.php(6): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', 'C:\\xampp\\htdocs...', 6, Array)
+#1 C:\xampp\htdocs\myprodxn\app\Views\profile\edit.php(399): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\myprodxn\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\myprodxn\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\myprodxn\system\Common.php(1092): CodeIgniter\View\View->render('profile/edit', Array, true)
+#5 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(44): view('profile/edit', Array)
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->index()
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#8 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2021-11-08 13:59:50 --> Array to string conversion
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(171): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', 'C:\\xampp\\htdocs...', 171, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->updateProfileAndBanner()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 14:00:06 --> Array to string conversion
+#0 C:\xampp\htdocs\myprodxn\public\includes\footer.php(6): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', 'C:\\xampp\\htdocs...', 6, Array)
+#1 C:\xampp\htdocs\myprodxn\app\Views\profile\edit.php(399): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\myprodxn\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\myprodxn\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\myprodxn\system\Common.php(1092): CodeIgniter\View\View->render('profile/edit', Array, true)
+#5 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(44): view('profile/edit', Array)
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->index()
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#8 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2021-11-08 14:01:07 --> Array to string conversion
+#0 C:\xampp\htdocs\myprodxn\public\includes\footer.php(6): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', 'C:\\xampp\\htdocs...', 6, Array)
+#1 C:\xampp\htdocs\myprodxn\app\Views\profile\edit.php(399): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\myprodxn\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\myprodxn\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\myprodxn\system\Common.php(1092): CodeIgniter\View\View->render('profile/edit', Array, true)
+#5 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(44): view('profile/edit', Array)
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->index()
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#8 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2021-11-08 14:08:46 --> Array to string conversion
+#0 C:\xampp\htdocs\myprodxn\public\includes\footer.php(6): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', 'C:\\xampp\\htdocs...', 6, Array)
+#1 C:\xampp\htdocs\myprodxn\app\Views\profile\edit.php(399): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\myprodxn\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\myprodxn\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\myprodxn\system\Common.php(1092): CodeIgniter\View\View->render('profile/edit', Array, true)
+#5 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Profile.php(44): view('profile/edit', Array)
+#6 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Profile->index()
+#7 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Profile))
+#8 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2021-11-08 14:55:20 --> Undefined variable: like_class
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(340): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 340, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getIndustrydata()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 16:00:42 --> Undefined index: story_id
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(345): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 345, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getIndustrydata()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 16:05:12 --> Undefined index: story_id
+#0 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(345): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'C:\\xampp\\htdocs...', 345, Array)
+#1 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getIndustrydata()
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2021-11-08 04:47:26 --> Undefined variable: totalTime
+#0 C:\xampp\htdocs\myprodxn\system\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 40, Array)
+#1 C:\xampp\htdocs\myprodxn\system\Debug\Toolbar.php(413): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\myprodxn\system\Debug\Toolbar.php(375): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#3 C:\xampp\htdocs\myprodxn\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#4 C:\xampp\htdocs\myprodxn\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(299): CodeIgniter\Events\Events::trigger('pre_system')
+#6 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2021-11-08 04:47:30 --> Undefined variable: totalTime
+#0 C:\xampp\htdocs\myprodxn\system\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 40, Array)
+#1 C:\xampp\htdocs\myprodxn\system\Debug\Toolbar.php(413): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\myprodxn\system\Debug\Toolbar.php(375): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#3 C:\xampp\htdocs\myprodxn\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#4 C:\xampp\htdocs\myprodxn\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#5 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(299): CodeIgniter\Events\Events::trigger('pre_system')
+#6 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2021-11-08 18:02:35 --> Undefined variable: profileImages
+#0 C:\xampp\htdocs\myprodxn\app\Core\MyController.php(239): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 239, Array)
+#1 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(185): App\Core\MyController->getNeed(Array)
+#2 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(802): App\Controllers\WebControllers\Home->getIndustrydata()
+#3 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\WebControllers\Home))
+#4 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2021-11-08 23:05:53 --> syntax error, unexpected '")'>Reply</a>' (T_CONSTANT_ENCAPSED_STRING)
+#0 C:\xampp\htdocs\myprodxn\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs...')
+#1 C:\xampp\htdocs\myprodxn\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Core\\MyCont...')
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Core\\MyCont...')
+#3 C:\xampp\htdocs\myprodxn\app\Controllers\WebControllers\Home.php(9): spl_autoload_call('App\\Core\\MyCont...')
+#4 C:\xampp\htdocs\myprodxn\system\Autoloader\Autoloader.php(264): include_once('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\myprodxn\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs...')
+#6 C:\xampp\htdocs\myprodxn\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#7 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#8 [internal function]: spl_autoload_call('App\\Controllers...')
+#9 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(767): class_exists('\\App\\Controller...', true)
+#10 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(386): CodeIgniter\CodeIgniter->startController()
+#11 C:\xampp\htdocs\myprodxn\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\myprodxn\index.php(43): CodeIgniter\CodeIgniter->run()
+#13 {main}

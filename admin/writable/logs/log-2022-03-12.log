@@ -1,0 +1,193 @@
+CRITICAL - 2022-03-12 10:17:32 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:18:44 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:18:46 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:19:08 --> Failed to parse MongoDB URI: 'mongodb://:@localhost:27017/?authSource=admin&authMechanism=SCRAM-SHA-256'. 'SCRAM-SHA-256' authentication mechanism requires username.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Client.php(130): MongoDB\Driver\Manager->__construct('mongodb://:@loc...', Array, Array)
+#1 C:\xampp\htdocs\politician\app\Core\MyModel.php(20): MongoDB\Client->__construct('mongodb://:@loc...')
+#2 C:\xampp\htdocs\politician\app\Models\Sitefunction.php(11): App\Core\MyModel->__construct()
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(22): App\Models\Sitefunction->__construct()
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:19:17 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:19:48 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:19:50 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:19:50 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:25:14 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:25:15 --> Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\Find.php(341): MongoDB\Driver\Server->executeQuery('DB_DATABASE.use...', Object(MongoDB\Driver\Query), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(666): MongoDB\Operation\Find->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(89): MongoDB\Collection->find(Array, Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->getMultiple('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:29:03 --> Invalid argument supplied for foreach()
+#0 C:\xampp\htdocs\politician\app\Views\index\index.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argumen...', 'C:\\xampp\\htdocs...', 14, Array)
+#1 C:\xampp\htdocs\politician\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\politician\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\politician\system\Common.php(1092): CodeIgniter\View\View->render('index/index', Array, true)
+#4 C:\xampp\htdocs\politician\app\Controllers\Index.php(25): view('index/index', Array)
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#7 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-03-12 10:34:55 --> Array to string conversion
+#0 C:\xampp\htdocs\politician\app\Core\MyModel.php(94): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', 'C:\\xampp\\htdocs...', 94, Array)
+#1 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->storeOne(Array)
+#2 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#3 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-03-12 10:42:34 --> Object of class App\Models\Sitefunction could not be converted to string
+#0 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->storeOne('users', Array)
+#1 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#2 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#3 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-03-12 10:54:49 --> Bulk write failed due to previous MongoDB\Driver\Exception\AuthenticationException: Authentication failed.
+#0 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Operation\InsertOne.php(136): MongoDB\Driver\Server->executeBulkWrite('politician.user...', Object(MongoDB\Driver\BulkWrite), Array)
+#1 C:\xampp\htdocs\politician\vendor\mongodb\mongodb\src\Collection.php(934): MongoDB\Operation\InsertOne->execute(Object(MongoDB\Driver\Server))
+#2 C:\xampp\htdocs\politician\app\Core\MyModel.php(99): MongoDB\Collection->insertOne(Array)
+#3 C:\xampp\htdocs\politician\app\Controllers\Index.php(23): App\Core\MyModel->storeOne('users', Array)
+#4 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-03-12 10:55:18 --> Undefined variable: data
+#0 C:\xampp\htdocs\politician\app\Views\index\index.php(14): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 14, Array)
+#1 C:\xampp\htdocs\politician\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\politician\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\politician\system\Common.php(1092): CodeIgniter\View\View->render('index/index', Array, true)
+#4 C:\xampp\htdocs\politician\app\Controllers\Index.php(26): view('index/index', Array)
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#7 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-03-12 11:07:55 --> Cannot use object of type MongoDB\Driver\Cursor as array
+#0 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#1 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#2 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-03-12 11:08:54 --> Undefined property: MongoDB\Driver\Cursor::$data
+#0 C:\xampp\htdocs\politician\app\Controllers\Index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'C:\\xampp\\htdocs...', 26, Array)
+#1 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#2 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#3 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-03-12 11:09:04 --> Cannot use object of type MongoDB\Driver\Cursor as array
+#0 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#1 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#2 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-03-12 11:10:22 --> Undefined variable: data
+#0 C:\xampp\htdocs\politician\app\Views\index\index.php(14): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'C:\\xampp\\htdocs...', 14, Array)
+#1 C:\xampp\htdocs\politician\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\politician\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\politician\system\Common.php(1092): CodeIgniter\View\View->render('index/index', Array, true)
+#4 C:\xampp\htdocs\politician\app\Controllers\Index.php(27): view('index/index', Array)
+#5 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#7 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-03-12 11:11:19 --> Cannot use object of type MongoDB\Driver\Cursor as array
+#0 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#1 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#2 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-03-12 00:14:19 --> unlink(C:\xampp\htdocs\politician\writable\debugbar/debugbar_1647064465.json): No such file or directory
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp...', 'C:\\xampp\\htdocs...', 74, Array)
+#1 C:\xampp\htdocs\politician\system\Debug\Toolbar\Collectors\History.php(74): unlink('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\politician\system\Debug\Toolbar.php(399): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles(1647065650, 20)
+#3 C:\xampp\htdocs\politician\system\Debug\Toolbar.php(375): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#4 C:\xampp\htdocs\politician\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#5 C:\xampp\htdocs\politician\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(299): CodeIgniter\Events\Events::trigger('pre_system')
+#7 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}

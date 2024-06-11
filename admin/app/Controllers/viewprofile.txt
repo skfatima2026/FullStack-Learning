@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8">
+    <title>User Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bolo is creative one page website template">
+    <meta name="author" content="">
+
+    <!--[if lt IE 9]>
+	<script src="js/html5shiv.js"></script>
+	<![endif]-->
+
+    <!-- CSS Files
+    ================================================== -->
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/bootstrap-grid.min.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/bootstrap-reboot.min.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/animate.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/owl.carousel.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/owl.theme.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/owl.transitions.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/jquery.countdown.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/style.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/track.css" type="text/css">
+    <link rel="stylesheet" href="<?= ASSETSPATH ?>css/colors/red.css" type="text/css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+
+<body id="homepage">
+
+    <div id="wrapper">
+
+        <div class="page-overlay">
+            <div class="preloader-wrap">
+                <div class="spinner">
+                    <div class="bounce1"></div>
+                    <div class="bounce2"></div>
+                    <div class="bounce3"></div>
+                </div>
+            </div>
+        </div>
+
+        <?php include(INCLUDESPATH . "header.php"); ?>
+        <!-- section begin -->
+        <section id="section-intro " class=" relative owl-slide-wrapper text-light no-top no-bottom " style="height: 300px; " data-bgimage="url(<?= ASSETSPATH ?>images/background/2.jpg) " data-stellar-background-ratio=".2 ">
+            <div class="overlay-bg t50 ">
+
+                <div class="center-y relative ">
+                    <div class="container ">
+                        <div class="row ">
+                            <div class="col-md-7 mt-5 " style="margin-top: 50px; ">
+                                <div class="spacer-double d-block d-sm-none d-md-block "></div>
+                                <div class="spacer-double "></div>
+
+                                <h1 class="big b ">User Profile</h1>
+                                <div class="spacer-single "></div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- section close -->
+        <section>
+            <div class="m-5">
+                <div class="row  ">
+                    <div class="col-xl-3 col-lg-3 col-md-12 col-sm-12 col-12 ">
+                        <div class="card h-100 shadow ">
+                            <div class="card-body ">
+                                <div class="account-settings ">
+                                    <div class="user-profile ">
+
+                                        <h5 class="user-name "><i class="fa fa-user m-2 "></i><?= $userData['user_name'] ?></h5>
+                                        <h6 class="user-email "><i class="fa fa-envelope m-2 "></i><?= $userData['user_email'] ?>
+                                        </h6>
+                                        <h6 class="user-email "><i class="fa fa-phone m-2 "></i><?= $userData['user_contact'] ?>
+                                        </h6>
+                                    </div>
+                                    <hr>
+
+                                    <div>
+                                        <h5 class="user-email ">Address </h5>
+                                        <h6><?= $userData['user_address'] ?></h6>
+                                        <br>
+                                        <h5 class="user-email "><b>Country / Region </b></h5>
+                                        <h6><?= $userData['country_name'] ?></h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-9 col-lg-9 col-md-12 col-sm-12 col-12 ">
+                        <div class="card h-100 shadow ">
+                            <div class="card-body ">
+
+                                <!-- Bootstrap CSS -->
+                                <!-- jQuery first, then Bootstrap JS. -->
+                                <!-- Nav tabs -->
+
+
+                                <ul class="nav nav-tabs">
+                                    <li class="nav-item active"><a class="nav-link active" data-toggle="tab" href="#profile">Edit Profile Details</a></li>
+                                    <li class="nav-item active"><a data-toggle="tab" class="nav-link" href="#Orders">Order History</a></li>
+                                    <li class="nav-item active"><a data-toggle="tab" class="nav-link " href="#track">Track Current Order</a></li>
+
+                                </ul>
+
+
+                                <div class="tab-content">
+                                    <div id="profile" class="tab-pane fade in show  active">
+                                        <form action="" method="Post">
+                                            <div class="mt-0" style="height: 550px;">
+                                                <div class="row gutters ">
+
+                                                    <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12 ">
+                                                        <h6 class="mb-2 text-primary ">Personal Details</h6>
+                                                    </div>
+                                                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 ">
+                                                        <div class="form-group ">
+                                                            <label for="fullName ">Full Name</label>
+                                                            <input type="text " class="form-control " id="fullName " name="user_name" value="<?= $userData['user_name'] ?>" placeholder="Enter full name ">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 ">
+                                                        <div class="form-group ">
+                                                            <label for="eMail ">Email</label>
+                                                            <input type="email " class="form-control " id="eMail " name="user_email" value="<?= $userData['user_email'] ?>" readonly placeholder="Enter email ID ">
+                                                        </div>
+                                                    </div>
+                                                    <input type="hidden" id="emailID" value="<?= $userData['user_email'] ?>">
+                                                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 ">
+                                                        <div class="form-group ">
+                                                            <label for="phone ">Phone</label>
+                                                            <input type="text " class="form-control " id="phone " name="user_contact" value="<?= $userData['user_contact'] ?>" placeholder="Enter phone number ">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12 ">
+                                                        <h6 class="mt-3 mb-2 text-primary ">Address</h6>
+                                                    </div>
+
+                                                </div>
+                                                <div class="row gutters ">
+
+
+                                                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 ">
+                                                        <div class="form-group ">
+                                                            <label for="ciTy ">Country</label>
+                                                            <select class="form-control " placeholder="Select one " name="user_country">
+                                                                <?php
+
+                                                                if (!empty($country)) {
+
+                                                                    foreach ($country as $a) {
+                                                                ?>
+                                                                        <option value="<?= $a["id"] ?>"><?= $a['country_name']; ?></option>
+                                                                <?php   }
+                                                                } ?>
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 ">
+                                                        <div class="form-group ">
+                                                            <label for="sTate ">Address</label>
+                                                            <input type="text " class="form-control " id="sTate " name="user_address" value="<?= $userData['user_address'] ?>" placeholder="Enter State ">
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                                <div class="row gutters ">
+                                                    <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12 ">
+                                                        <div class="text-right ">
+                                                            <button type="button " id="submit " name="submit " class="btn btn-primary" formaction=" Profile/edit/<?= $userData['id'] ?>"> Update
+                                                            </button>
+                                                            <!-- <button class="btn btn-primary " formaction="Profile/edit/<?= $userData['id'] ?>"> -->
+                                                            <!-- </div> -->
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+
+
+                                                <div class="row gutters ">
+
+                                                    <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12 ">
+                                                        <h6 class="mb-2 text-primary ">Update Email</h6>
+                                                    </div>
+
+                                                    <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12 ">
+
+                                                        <a href="#" class="btn btn-primary" onclick="sendOTP()" data-toggle="modal" style="
+    color: white" data-target=" #ModalLoginForm"> Update
+                                                        </a>
+                                                        <!-- <button type="button " id="submit " name="submit " class="btn btn-primary" formaction="Profile/sendotp"> Update
+                                                        </button> -->
+
+                                                    </div>
+                                                </div>
+
+                                        </form>
+                                        <!-- <form id="saveForm" action="Profile/sendotp" method="post"></form>
+                                        <form id="deleteForm" action="/post/dispatch/delete" method="post"></form> -->
+
+                                    </div>
+                                    <!--
+                                    <form action=" profile/verifyotp/<?= $userData['id'] ?>" method="post">
+                                                                <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12 ">
+
+                                                                    <div class="form-group ">
+                                                                        <label for="emailfield ">Enter Otp</label>
+                                                                        <input type="text " class="form-control " id="otp " name="otpm" placeholder="Enter otp ">
+
+                                                                        <div class="form-group "><button type="button " id="submit " name="submit " class="btn btn-primary ">Verify and update </button>
+                                                                        </div>
+
+                                                                    </div>
+                                                                </div>
+                                        </form>
+
+
+                                    </div>
+                                </div>
+
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                    -->
+
+
+
+                                </div>
+
+
+                                <!-- Modal HTML Markup -->
+                                <div id="ModalLoginForm" class="modal fade">
+                                    <div class="modal-dialog" role="document">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h3>
+                                                    <center>
+                                                        <font color="blue">
+                                                            Update Email
+                                                        </font>
+                                                    </center>
+                                                </h3>
+                                            </div>
+                                            <div class="modal-body">
+                                                <form role="form" method="POST" action="profile/verifyotp">
+                                                    <input type="hidden" name="_token" value="">
+
+                                                    <div class="form-group">
+                                                        <label class="control-label">Enter Otp</label>
+                                                        <div>
+                                                            <input type="text" class="form-control input-lg" name="otpm">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="form-group">
+                                                        <label class="control-label">New Email Address</label>
+                                                        <div>
+                                                            <input type="email" class="form-control input-lg" name="email" value="">
+                                                        </div>
+                                                    </div>
+
+
+                                                    <div class="form-group">
+                                                        <div>
+                                                            <button type="submit" class="btn btn-success">Update</button>
+
+
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                                <!-- <h1>Or Signup!</h1>
+                                                <form role="form" method="POST" action="">
+                                                    <input type="hidden" name="_token" value="">
+                                                    <div class="form-group">
+                                                        <label class="control-label">Username</label>
+                                                        <div>
+                                                            <input type="text" class="form-control input-lg" name="name" value="">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label class="control-label">E-Mail Address</label>
+                                                        <div>
+                                                            <input type="email" class="form-control input-lg" name="email" value="">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label class="control-label">Password</label>
+                                                        <div>
+                                                            <input type="password" class="form-control input-lg" name="password">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label class="control-label">Confirm Password</label>
+                                                        <div>
+                                                            <input type="password" class="form-control input-lg" name="password_confirmation">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <div>
+                                                            <button type="submit" class="btn btn-success">
+                                                                Register
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </form> -->
+                                            </div>
+                                        </div><!-- /.modal-content -->
+                                    </div><!-- /.modal-dialog -->
+                                </div><!-- /.modal -->
+
+                                <div id="Orders" class="tab-pane fade">
+
+                                    <h3 class="mt-3">Your Orders</h3>
+                                    <div class="container" style="height: 550px;">
+                                        <table class="table table-responsive">
+                                            <tr>
+                                                <th>Id</th>
+                                                <th>Booking Type</th>
+                                                <th>Date</th>
+                                                <th>Status</th>
+                                                <th>Action</th>
+                                            </tr>
+                                            <?php foreach ($orderData as $order) { ?>
+                                                <tr>
+                                                    <td><?= $order['id']; ?></td>
+                                                    <td>General Booking</td>
+                                                    <td><?= $order['created'] ?></td>
+                                                    <td>
+                                                        <div class="badge badge-warning">Order Placed</div>
+                                                    </td>
+                                                    <td><a class="btn btn-info text-white pt-0 pb-0" href="profile/details/<?= $order['id'] ?>">View</a></td>
+                                                </tr>
+                                            <?php } ?>
+                                        </table>
+                                    </div>
+
+                                </div>
+                                <div id="track" class="tab-pane fade">
+                                    <h3 class="mt-2">Track Your Current Order</h3>
+                                    <div class="container " style="height: 100%;">
+                                        <article class="card">
+
+                                            <div class="card-body mb-5">
+                                                <?php foreach ($current_bookings as $key => $value) { ?>
+                                                    <ul class="row">
+                                                        <li class="col-md-6">
+                                                            <figure class="itemside mb-3">
+                                                                <figcaption class="info align-self-center">
+                                                                    <p class="title">General Booking <br> 1 X
+                                                                        $<?= $value['booking_total'] ?> =
+                                                                        $<?= $value['booking_total'] ?>
+                                                                        <button style="align-content: flex-end;" type="button" class="btn-sm btn-dark pt-1 pb-1 ml-5" data-toggle="modal" data-target="#exampleModal<?= $key ?>">
+                                                                            More Details
+                                                                        </button>
+                                                                        <!-- Modal -->
+                                                                    <div class="modal fade" id="exampleModal<?= $key ?>" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel<?= $key ?>" aria-hidden="true">
+                                                                        <div class="modal-dialog" role="document">
+                                                                            <div class="modal-content" style="width: 100%;">
+                                                                                <div class="modal-header">
+                                                                                    <h5 class="modal-title" id="exampleModalLabel<?= $key ?>">
+                                                                                        Order
+                                                                                        Details</h5>
+                                                                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                                                                        <span aria-hidden="true">&times;</span>
+                                                                                    </button>
+                                                                                </div>
+                                                                                <div class="modal-body">
+                                                                                    <h4 class="text-center">Your Order
+                                                                                    </h4>
+                                                                                    <table class="table table-responsive">
+                                                                                        <tbody>
+                                                                                            <tr>
+                                                                                                <td>BOOKING FROM </td>
+
+                                                                                                <td><?= $value['origin_name'] ?>
+                                                                                                    -
+                                                                                                    <?= $value['origin_country'] ?>
+                                                                                                </td>
+
+                                                                                            </tr>
+                                                                                            <tr>
+                                                                                                <td>BOOKING DESTINATION
+                                                                                                </td>
+
+                                                                                                <td><?= $value['destination_name'] ?>
+                                                                                                    -
+                                                                                                    <?= $value['destination_country'] ?>
+                                                                                                </td>
+
+                                                                                            </tr>
+                                                                                            <tr>
+                                                                                                <th>General Booking</th>
+                                                                                                <th>Subtotal</th>
+
+                                                                                            </tr>
+                                                                                            <?php foreach ($value['items'] as $key1 => $value1) { ?>
+                                                                                                <tr>
+                                                                                                    <td><?= $value1['category_name'] ?><br><?= $value1['product_name'] ?>
+                                                                                                        x
+                                                                                                        <?= $value1['booking_quantity'] ?>
+                                                                                                    </td>
+
+                                                                                                    <td>$<?= $value1['booking_cost'] ?>
+                                                                                                    </td>
+
+                                                                                                </tr>
+                                                                                            <?php } ?>
+
+
+                                                                                        </tbody>
+                                                                                        <tfoot class="bg-light">
+
+                                                                                            <tr>
+                                                                                                <td><b>Total</b>
+                                                                                                </td>
+
+                                                                                                <td><b>$<?= $value['booking_total'] ?></b>
+                                                                                                </td>
+
+                                                                                            </tr>
+                                                                                        </tfoot>
+
+
+                                                                                    </table>
+                                                                                </div>
+
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <!-- Modal -->
+                                                                </figcaption>
+
+                                                            </figure>
+
+                                                        </li>
+
+
+                                                    </ul>
+                                                <?php } ?>
+
+                                                <hr>
+                                                <?php if ($recent_order['status'] == 3) { ?>
+                                                    <h6>Order ID: OD45345345435</h6>
+                                                    <article class="card">
+                                                        <div class="card-body row">
+                                                            <div class="col-md-3"> <strong>Scheduled Booking
+                                                                    time:</strong> <br>10 June
+                                                                2021</div>
+                                                            <div class="col-md-3"> <strong>Delivery Personne:</strong>
+                                                                <br> Alex kim, |
+                                                                <i class="fa fa-phone"></i> +1598675986
+                                                            </div>
+                                                            <div class="col-md-3"> <strong>Status:</strong> <br> Order
+                                                                confirmed </div>
+                                                            <div class="col-md-3"> <strong>Tracking #:</strong> <br>
+                                                                XL045903594059
+                                                            </div>
+                                                        </div>
+                                                    </article>
+                                                <?php
+                                                } ?>
+                                                <div class="track">
+                                                    <div class="step <?php if ($recent_order['status'] >= 1) {
+                                                                            echo "active";
+                                                                        } ?>">
+                                                        <span class="icon"> <i class="fa fa-check"></i>
+                                                        </span> <span class="text">Order confirmed</span>
+                                                    </div>
+                                                    <div class="step <?php if ($recent_order['status'] >= 2) {
+                                                                            echo "active";
+                                                                        } ?> ">
+                                                        <span class="icon"> <i class="fa fa-user"></i> </span> <span class="text">
+                                                            Order Scheduled</span>
+                                                    </div>
+                                                    <div class="step <?php if ($recent_order['status'] >= 3) {
+                                                                            echo "active";
+                                                                        } ?>">
+                                                        <span class="icon"> <i class="fa fa-truck"></i> </span>
+                                                        <span class="text"> On
+                                                            the way </span>
+                                                    </div>
+                                                    <div class="step <?php if ($recent_order['status'] >= 4) {
+                                                                            echo "active";
+                                                                        } ?>">
+                                                        <span class="icon"> <i class="fa fa-archive"></i> </span>
+                                                        <span class="text">Order Shipped</span>
+                                                    </div>
+                                                </div>
+
+
+
+                                            </div>
+                                        </article>
+                                    </div>
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+
+
+    </section>
+
+
+    <!-- footer begin -->
+    <footer>
+        <div class="container ">
+            <div class="row ">
+                <div class="col-md-6 sm-mb10 ">
+                    <div class="mt10 ">&copy; Copyright XloGist </div>
+                </div>
+
+                <div class="col-md-6 text-left text-md-right ">
+                    <div class="social-icons ">
+                        <a href="# "><i class="fa fa-facebook fa-lg "></i></a>
+                        <a href="# "><i class="fa fa-twitter fa-lg "></i></a>
+                        <a href="# "><i class="fa fa-linkedin fa-lg "></i></a>
+                        <a href="# "><i class="fa fa-google-plus fa-lg "></i></a>
+                        <a href="# "><i class="fa fa-rss fa-lg "></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- footer close -->
+
+    <a href="# " id="back-to-top "></a>
+
+
+
+    </div>
+
+    <!-- Javascript Files
+    ================================================== -->
+    <script src="<?= ASSETSPATH ?>js/jquery.min.js "></script>
+
+
+    <script src="<?= ASSETSPATH ?>js/bootstrap.min.js ">
+    </script>
+    <script src="<?= ASSETSPATH ?>js/jquery.isotope.min.js "></script>
+    <script src="<?= ASSETSPATH ?>js/easing.js "></script>
+    <script src="<?= ASSETSPATH ?>js/owl.carousel.js "></script>
+    <script src="<?= ASSETSPATH ?>js/jquery.countTo.js "></script>
+    <script src="<?= ASSETSPATH ?>js/wow.min.js "></script>
+    <script src="<?= ASSETSPATH ?>js/jquery.magnific-popup.min.js "></script>
+    <script src="<?= ASSETSPATH ?>js/enquire.min.js "></script>
+    <script src="<?= ASSETSPATH ?>js/jquery.stellar.min.js "></script>
+    <script src="<?= ASSETSPATH ?>js/jquery.plugin.js "></script>
+    <script src="<?= ASSETSPATH ?>js/jquery.easeScroll.js "></script>
+    <script src="<?= ASSETSPATH ?>js/designesia.js "></script>
+    <script src="<?= ASSETSPATH ?>js/validation.js "></script>
+
+    <script>
+        function sendOTP() {
+            var var1 = $("#emailID").val();
+            console.log(var1);
+            $.ajax({
+                url: "<?= PROFILE_PATH ?>/sendotp",
+                type: "POST",
+                data: {
+                    "user_email": var1,
+                },
+                success: function(data, textStatus, jqXHR) {
+                    console.log("Success");
+                },
+                error: function(jqXHR, textStatus, errorThrown) {
+
+                }
+            });
+
+        }
+    </script>
+
+
+</body>
+
+</html>

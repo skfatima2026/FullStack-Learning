@@ -1,0 +1,21 @@
+CRITICAL - 2022-05-19 11:37:43 --> Invalid file: index/index.php
+#0 /home1/accurvq6/public_html/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index/index.php')
+#1 /home1/accurvq6/public_html/system/Common.php(1092): CodeIgniter\View\View->render('index/index', Array, true)
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(41): view('index/index', Array)
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-19 11:56:52 --> include(): https:// wrapper is disabled in the server configuration by allow_url_include=0
+#0 /home1/accurvq6/public_html/app/Views/index/index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(): http...', '/home1/accurvq6...', 1, Array)
+#1 /home1/accurvq6/public_html/app/Views/index/index.php(1): include()
+#2 /home1/accurvq6/public_html/system/View/View.php(214): include('/home1/accurvq6...')
+#3 /home1/accurvq6/public_html/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 /home1/accurvq6/public_html/system/Common.php(1092): CodeIgniter\View\View->render('index/index', Array, true)
+#5 /home1/accurvq6/public_html/app/Controllers/Index.php(41): view('index/index', Array)
+#6 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#7 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#8 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}

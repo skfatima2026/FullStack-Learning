@@ -1,0 +1,28 @@
+ERROR - 2022-05-31 14:29:26 --> Unknown column 'lt.vendor_id' in 'on clause'
+CRITICAL - 2022-05-31 14:29:26 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(1093): App\Core\MyModel->get_all_rows('tbl_lead_time a...', 'vc.vendor_name,...', Array, Array)
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->leadTimedetails()
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2022-05-31 14:29:38 --> Unknown column 'ttc.price' in 'field list'
+CRITICAL - 2022-05-31 14:29:38 --> Call to a member function getResult() on bool
+#0 /home1/accurvq6/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home1/accurvq6/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(327): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', 't.id as id,ttc....', Array, Array, Array, '', '', Array, 'ttc.tool_id,ttc...')
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->calculatedetails('11')
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-31 15:29:51 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 979, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(979): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->inventory_graph()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}

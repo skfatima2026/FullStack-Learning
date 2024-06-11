@@ -1,0 +1,142 @@
+CRITICAL - 2023-02-28 11:37:03 --> Undefined variable $lotwiseInventory
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/enquiryDetails.php(2032): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 2032)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/enquiry...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(428): view('enquiry/enquiry...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewEnquirydetails('1')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-28 11:39:29 --> Undefined variable $lotwiseInventory
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/enquiryDetails.php(2032): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 2032)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/enquiry...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(428): view('enquiry/enquiry...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewEnquirydetails('1')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-02-28 15:46:27 --> Unknown column 'enquiry_id' in 'field list'
+ERROR - 2023-02-28 15:46:27 --> Unknown column 'vendor_id' in 'where clause'
+CRITICAL - 2023-02-28 15:46:27 --> Call to a member function getResult() on bool
+#0 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home4/daylap9a/public_html/admin/app/Controllers/Inventory.php(610): App\Core\MyModel->get_all_rows('tbl_po_invoice_...', '*', Array)
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->placeOrder()
+#4 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2023-02-28 16:12:31 --> Unknown column 'enquiry_id' in 'field list'
+ERROR - 2023-02-28 16:12:31 --> Unknown column 'vendor_id' in 'where clause'
+CRITICAL - 2023-02-28 16:12:31 --> Call to a member function getResult() on bool
+#0 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home4/daylap9a/public_html/admin/app/Controllers/Inventory.php(610): App\Core\MyModel->get_all_rows('tbl_po_invoice_...', '*', Array)
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Inventory->placeOrder()
+#4 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inventory))
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-02-28 16:55:16 --> Undefined variable $enquiry_id
+#0 /home4/daylap9a/public_html/admin/app/Views/inventory/toolBreakageReport.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 18)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/toolB...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2179): view('inventory/toolB...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->toolBreakageReport('3')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-02-28 16:55:39 --> Unknown column 'e.machine_id' in 'on clause'
+CRITICAL - 2023-02-28 16:55:39 --> Call to a member function getResult() on bool
+#0 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#2 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(676): App\Core\MyModel->get_all_rows('tbl_shift_detai...', 'e.no_of_compone...', Array, Array)
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewShifts('3')
+#4 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-02-28 16:55:45 --> Undefined variable $enquiry_id
+#0 /home4/daylap9a/public_html/admin/app/Views/inventory/toolBreakageReport.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 18)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('inventory/toolB...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2179): view('inventory/toolB...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->toolBreakageReport('3')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-28 17:25:51 --> Undefined variable $Membername
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/invoicefinal.php(277): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 277)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2282): view('enquiry/invoice...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewPOInvoice('1', '22-23')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-28 17:27:16 --> Undefined variable $Membername
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/invoicefinal.php(277): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 277)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2282): view('enquiry/invoice...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewPOInvoice('1', '22-23')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-28 17:27:49 --> Undefined variable $Membername
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/invoicefinal.php(277): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 277)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2284): view('enquiry/invoice...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewPOInvoice('1', '22-23')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-28 17:28:21 --> Undefined variable $Membername
+#0 /home4/daylap9a/public_html/admin/app/Views/enquiry/invoicefinal.php(277): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 277)
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(214): include('/home4/daylap9a...')
+#2 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#4 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2284): view('enquiry/invoice...', Array)
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewPOInvoice('1', '22-23')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-28 17:28:41 --> Undefined constant "purchaseOrderDetails"
+#0 /home4/daylap9a/public_html/admin/system/View/View.php(214): include()
+#1 /home4/daylap9a/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /home4/daylap9a/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/invoice...', Array, true)
+#3 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2284): view('enquiry/invoice...', Array)
+#4 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->viewPOInvoice('1', '22-23')
+#5 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-02-28 21:07:27 --> Unknown column 'quantity' in 'field list'
+ERROR - 2023-02-28 21:07:27 --> Unknown column 'reservice_flag' in 'field list'
+ERROR - 2023-02-28 21:07:27 --> Unknown column 'quantity' in 'field list'
+ERROR - 2023-02-28 21:07:27 --> Unknown column 'reservice_flag' in 'field list'
+ERROR - 2023-02-28 21:10:31 --> Unknown column 'quantity' in 'field list'
+ERROR - 2023-02-28 21:10:31 --> Unknown column 'reservice_flag' in 'field list'
+ERROR - 2023-02-28 21:10:31 --> Unknown column 'quantity' in 'field list'
+ERROR - 2023-02-28 21:10:31 --> Unknown column 'reservice_flag' in 'field list'
+ERROR - 2023-02-28 21:12:00 --> Unknown column 'quantity' in 'field list'
+ERROR - 2023-02-28 21:12:00 --> Unknown column 'reservice_flag' in 'field list'
+ERROR - 2023-02-28 21:12:01 --> Unknown column 'quantity' in 'field list'
+ERROR - 2023-02-28 21:12:01 --> Unknown column 'reservice_flag' in 'field list'

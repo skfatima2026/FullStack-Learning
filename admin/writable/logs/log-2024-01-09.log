@@ -1,0 +1,11 @@
+CRITICAL - 2024-01-09 12:07:17 --> Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+#0 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Views/sitesetting/faqindex.php(2): include()
+#1 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(214): include('/Applications/X...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/Common.php(1094): CodeIgniter\View\View->render('sitesetting/faq...', Array, true)
+#4 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/app/Controllers/Commondesign.php(1830): view('sitesetting/faq...', Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(802): App\Controllers\Commondesign->frequentlyaskedquestion()
+#6 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Commondesign))
+#7 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/siddhatvaweb/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

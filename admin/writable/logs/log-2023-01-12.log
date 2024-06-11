@@ -1,0 +1,46 @@
+CRITICAL - 2023-01-12 03:42:53 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-12 03:42:53 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-01-12 01:28:20 --> Uncaught ErrorException: Undefined variable $viewFile in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 235)
+#1 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): include()
+#2 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+
+Next ValueError: Path cannot be empty in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#1 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#2 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-01-12 01:28:29 --> Uncaught ErrorException: Undefined variable $viewFile in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home4/daylap9a...', 235)
+#1 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(235): include()
+#2 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+
+Next ValueError: Path cannot be empty in /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php:235
+Stack trace:
+#0 /home4/daylap9a/public_html/admin/system/Debug/Exceptions.php(132): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#1 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#2 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}

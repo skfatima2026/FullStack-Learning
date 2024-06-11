@@ -1,0 +1,149 @@
+ERROR - 2023-03-01 00:22:28 --> Unknown column 'reservice_flag' in 'field list'
+ERROR - 2023-03-01 00:22:46 --> Unknown column 'reservice_flag' in 'field list'
+ERROR - 2023-03-01 12:14:15 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:14:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2193): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', '*')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->copyEnquiryValues()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:14:15 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:14:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2193): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', '*')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->copyEnquiryValues()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:14:15 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:14:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(96): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(186): App\Core\MyModel->get_single_row('tbl_tools', '*', Array)
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:14:15 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:14:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(2193): App\Core\MyModel->get_all_rows('tbl_enquiry_det...', '*')
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->copyEnquiryValues()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:14:15 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:14:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(96): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(186): App\Core\MyModel->get_single_row('tbl_tools', '*', Array)
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:14:15 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:14:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(96): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(186): App\Core\MyModel->get_single_row('tbl_tools', '*', Array)
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:15:00 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:15:00 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(96): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(186): App\Core\MyModel->get_single_row('tbl_tools', '*', Array)
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:15:00 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:15:00 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(96): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(186): App\Core\MyModel->get_single_row('tbl_tools', '*', Array)
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-03-01 12:15:03 --> Error connecting to the database: Too many connections
+CRITICAL - 2023-03-01 12:15:03 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+#0 /home4/daylap9a/public_html/admin/system/Database/BaseConnection.php(570): CodeIgniter\Database\BaseConnection->initialize()
+#1 /home4/daylap9a/public_html/admin/system/Database/BaseBuilder.php(1428): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#2 /home4/daylap9a/public_html/admin/system/Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#3 /home4/daylap9a/public_html/admin/system/BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#4 /home4/daylap9a/public_html/admin/app/Core/MyModel.php(76): CodeIgniter\BaseModel->findAll()
+#5 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(82): App\Core\MyModel->get_all_rows('tbl_units', '*', Array)
+#6 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->add()
+#7 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#8 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-03-01 15:09:46 --> Undefined array key "tool_name"
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Enquiry.php(189): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 189)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->fetchToolmake()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-03-01 17:19:42 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(884): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 884)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->all_enquiry_multibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-03-01 17:19:42 --> Undefined array key 0
+#0 /home4/daylap9a/public_html/admin/app/Controllers/Cpc.php(540): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', '/home4/daylap9a...', 540)
+#1 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->allenquirycomponentmultibargraph()
+#2 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#3 /home4/daylap9a/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home4/daylap9a/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#5 {main}

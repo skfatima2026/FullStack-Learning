@@ -1,0 +1,68 @@
+ERROR - 2022-05-24 12:20:13 --> Column 'operation_sequence' cannot be null
+ERROR - 2022-05-24 12:20:13 --> Column 'operation_sequence' cannot be null
+ERROR - 2022-05-24 12:20:13 --> Column 'operation_sequence' cannot be null
+CRITICAL - 2022-05-24 15:23:21 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 489, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(489): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywise_piechart()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-24 15:23:21 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 489, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(489): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywise_piechart()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-24 15:23:21 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 356, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(356): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisetool()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-24 15:23:21 --> sizeof(): Parameter must be an array or an object that implements Countable
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Param...', '/home1/accurvq6...', 356, Array)
+#1 /home1/accurvq6/public_html/admin/app/Controllers/Cpc.php(356): sizeof(NULL)
+#2 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Cpc->enquirywisetool()
+#3 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Cpc))
+#4 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2022-05-24 17:27:20 --> Call to undefined method App\Controllers\Tools::fetchMember()
+#0 /home1/accurvq6/public_html/admin/app/Views/tools/index.php(2): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('tools/index', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Tools.php(30): view('tools/index', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Tools->index()
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tools))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-05-24 17:27:23 --> Call to undefined method App\Controllers\Project::fetchMember()
+#0 /home1/accurvq6/public_html/admin/app/Views/projects/index.php(2): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('projects/index', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Project.php(28): view('projects/index', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Project->index()
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Project))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-05-24 17:27:26 --> Call to undefined method App\Controllers\Enquiry::fetchMember()
+#0 /home1/accurvq6/public_html/admin/app/Views/enquiry/index.php(2): include()
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('enquiry/index', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Enquiry.php(35): view('enquiry/index', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Enquiry->index()
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Enquiry))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

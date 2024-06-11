@@ -1,0 +1,24 @@
+CRITICAL - 2022-03-09 11:23:03 --> include(C:/xampp/htdocs/ci_project_template/public/includes/header.php): failed to open stream: No such file or directory
+#0 C:\xampp\htdocs\politician\app\Views\index\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:/xamp...', 'C:\\xampp\\htdocs...', 1, Array)
+#1 C:\xampp\htdocs\politician\app\Views\index\index.php(1): include()
+#2 C:\xampp\htdocs\politician\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\politician\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\politician\system\Common.php(1092): CodeIgniter\View\View->render('index/index', Array, true)
+#5 C:\xampp\htdocs\politician\app\Controllers\Index.php(21): view('index/index', Array)
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#7 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#8 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2022-03-09 11:23:33 --> include(C:/xampp/htdocs/ci_project_template/public/includes/header.php): failed to open stream: No such file or directory
+#0 C:\xampp\htdocs\politician\app\Views\index\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:/xamp...', 'C:\\xampp\\htdocs...', 1, Array)
+#1 C:\xampp\htdocs\politician\app\Views\index\index.php(1): include()
+#2 C:\xampp\htdocs\politician\system\View\View.php(214): include('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\politician\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 C:\xampp\htdocs\politician\system\Common.php(1092): CodeIgniter\View\View->render('index/index', Array, true)
+#5 C:\xampp\htdocs\politician\app\Controllers\Index.php(21): view('index/index', Array)
+#6 C:\xampp\htdocs\politician\system\CodeIgniter.php(802): App\Controllers\Index->index()
+#7 C:\xampp\htdocs\politician\system\CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#8 C:\xampp\htdocs\politician\system\CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\politician\index.php(43): CodeIgniter\CodeIgniter->run()
+#10 {main}

@@ -1,0 +1,4 @@
+CRITICAL - 2023-09-21 08:18:35 --> Call to undefined function CodeIgniter\locale_set_default()
+#0 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/system/bootstrap.php(146): CodeIgniter\CodeIgniter->initialize()
+#1 /Applications/XAMPP/xamppfiles/htdocs/DaylaPrecisonNewFeatures/index.php(34): require('/Applications/X...')
+#2 {main}

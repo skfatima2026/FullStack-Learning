@@ -1,0 +1,11 @@
+CRITICAL - 2022-08-20 14:09:42 --> Undefined variable $count
+#0 /home1/accurvq6/public_html/admin/app/Views/tools/add.php(116): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', '/home1/accurvq6...', 116)
+#1 /home1/accurvq6/public_html/admin/system/View/View.php(214): include('/home1/accurvq6...')
+#2 /home1/accurvq6/public_html/admin/system/View/View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /home1/accurvq6/public_html/admin/system/Common.php(1092): CodeIgniter\View\View->render('tools/add', Array, true)
+#4 /home1/accurvq6/public_html/admin/app/Controllers/Tools.php(84): view('tools/add', Array)
+#5 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(802): App\Controllers\Tools->addview()
+#6 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tools))
+#7 /home1/accurvq6/public_html/admin/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home1/accurvq6/public_html/admin/index.php(43): CodeIgniter\CodeIgniter->run()
+#9 {main}

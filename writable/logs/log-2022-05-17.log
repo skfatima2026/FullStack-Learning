@@ -1,0 +1,117 @@
+CRITICAL - 2022-05-17 18:10:18 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:11:33 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:05 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:07 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:08 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:58 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:58 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:59 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:59 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:59 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:59 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:59 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2022-05-17 18:12:59 --> Class 'MongoDB\Driver\Manager' not found
+#0 /home1/accurvq6/public_html/app/Core/MyModel.php(24): MongoDB\Client->__construct('mongodb://root:...')
+#1 /home1/accurvq6/public_html/app/Models/Sitefunction.php(11): App\Core\MyModel->__construct()
+#2 /home1/accurvq6/public_html/app/Controllers/Index.php(22): App\Models\Sitefunction->__construct()
+#3 /home1/accurvq6/public_html/system/CodeIgniter.php(802): App\Controllers\Index->index()
+#4 /home1/accurvq6/public_html/system/CodeIgniter.php(399): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Index))
+#5 /home1/accurvq6/public_html/system/CodeIgniter.php(317): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /home1/accurvq6/public_html/index.php(43): CodeIgniter\CodeIgniter->run()
+#7 {main}
