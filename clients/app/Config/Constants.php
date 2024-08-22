@@ -91,11 +91,11 @@ define('DB_DATABASE', 'pisysqvw_pisyst');
 
 
 //DOMAIN Paths
-define('DOMAIN_URL', 'http://192.168.1.20/siddhatvaweb/');
+define('DOMAIN_URL', 'http://localhost/SidhatvaPractice/');
 define('SITE_URL', DOMAIN_URL . "clients");
 
 //BASE Paths
-define('DOMAIN_BASE_URL', $_SERVER['DOCUMENT_ROOT'] . '/siddhatvaweb/');
+define('DOMAIN_BASE_URL', $_SERVER['DOCUMENT_ROOT'] . '/SidhatvaPractice/');
 define('BASE_URL', DOMAIN_BASE_URL . "/clients/");
 
 //Assets
