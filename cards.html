@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Sidebar</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+ 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+        .nav-link { color: #fff; margin-bottom: 10px; font-size: 18px; }
+        .nav-link:hover { color: #ccc; }
+        .offcanvas-body { padding-top: 2rem; }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <img src="photo.jpg" alt="Sample Photo" class="img-fluid rounded shadow">
+    
+    <button class="btn btn-dark m-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarMenu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+
+    <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="sidebarMenu">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title fw-bold" id="sidebarLabel">Apna College</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            
+            <ul class="nav flex-column">
+                <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-image me-3"></i>Gallery</a></li>
+                <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-arrow-up-right-from-square me-3"></i>Shortcuts</a></li>
+                <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-photo-film me-3"></i>Exhibits</a></li>
+                <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-calendar-days me-3"></i>Events</a></li>
+                <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-store me-3"></i>Store</a></li>
+                <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-phone me-3"></i>Contact</a></li>
+                <li class="nav-item"><a href="#" class="nav-link"><i class="fa-regular fa-comments me-3"></i>Feedback</a></li>
+            </ul>
+
+        
+            <div class="social-media border-top border-secondary pt-3 text-center">
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-facebook fs-4"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-twitter fs-4"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-instagram fs-4"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-youtube fs-4"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
