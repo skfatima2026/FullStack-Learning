@@ -1,0 +1,9 @@
+CRITICAL - 2026-01-11 23:05:39 --> Error: Class "Firebase\JWT\JWT" not found
+[Method: POST, Route: login-check]
+in APPPATH\Controllers\AuthController.php on line 88.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuthController->loginCheck()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,87 @@
+<?php
+
+namespace App\Controllers;
+
+use App\Models\UserModel;
+use Firebase\JWT\JWT;
+use Firebase\JWT\Key;
+
+class AuthController extends BaseController
+{
+    public function register()
+    {
+        return view('register');
+    }
+
+public function registerPost()
+{
+    $userModel = new \App\Models\UserModel();
+
+    $name     = $this->request->getPost('name');
+    $email    = $this->request->getPost('email');
+    $password = $this->request->getPost('password');
+
+    if ($name == '' || $email == '' || $password == '') {
+        return $this->response->setJSON(['status' => false,'message' => 'All fields are required']);
+    }
+
+    $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
+
+    $data = [
+        'name' => $name,
+        'email' => $email,
+        'password' => $hashedPassword
+    ];
+
+    if ($userModel->insert($data)) {
+        return $this->response->setJSON(['status' => true,'message' => 'Registration successful']);
+    }
+
+    return $this->response->setJSON(['status' => false,'message' => 'Registration failed']);
+}
+
+
+    public function login()
+    {
+        return view('login');
+    }
+
+    public function loginCheck()
+    {
+        $email = $this->request->getPost('email');
+        $password = $this->request->getPost('password');
+
+        $userModel = new UserModel();
+
+    
+        $user = $userModel->where('email', $email)->first();
+
+        if (!$user) {
+            return json_encode(['status' => 'error','message' => 'Email not found']);
+        }
+
+if (password_verify($password, $user['password'])) {
+
+    $key = getenv('JWT_SECRET');
+
+    $payload = [
+        'iss' => 'myci4app',          
+        'iat' => time(),              
+        'exp' => time() + 3600,       
+        'user_id' => $user['id'],
+        'email' => $user['email']
+    ];
+
+    $token = JWT::encode($payload, $key, 'HS256');
+
+    return json_encode([
+        'status' => 'success',
+        'token' => $token
+    ]);
+}
+ else {
+         return json_encode(['status' => 'error', 'message' => 'Invalid password']);
+        }
+    }
+}
+
